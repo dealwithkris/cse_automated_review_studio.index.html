@@ -785,18 +785,19 @@
         <div class="flex flex-col lg:flex-row lg:items-start lg:justify-between gap-4 border-b border-slate-100 pb-4">
           <div class="space-y-1.5">
             <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 text-rose-800">
-              ON-DEMAND TOPIC VIDEO MODULE &bull; TEAM LYQA GRAMMAR &amp; CORRECT USAGE (74 LESSONS)
+              ON-DEMAND TOPIC VIDEO MODULE &bull; TEAM LYQA CSE PLAYLISTS (<span id="lyqa-header-total">159</span> UNIQUE LESSONS)
             </span>
             <h2 class="text-xl sm:text-2xl font-bold text-slate-900">
               Topic-by-Topic Video (by Team Lyqa)
             </h2>
             <p class="text-sm text-slate-600 max-w-3xl">
-              Stream all 74 unique lessons from Team Lyqa’s <strong>Grammar &amp; Correct Usage</strong> playlist directly inside the 16:9 studio player, filter by exam track or keyword, and save watched progress in <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">localStorage</code>.
+              Stream Team Lyqa CSE lessons directly inside the 16:9 studio player across <strong>Grammar &amp; Correct Usage</strong>, <strong>Vocabulary</strong>, <strong>Paragraph Organization</strong>, <strong>Reading Comprehension</strong>, <strong>Analogy</strong>, <strong>Logic</strong>, and <strong>Numerical Reasoning</strong>, filter by exam track or topic, and save watched progress in <code class="text-xs bg-slate-100 px-1.5 py-0.5 rounded">localStorage</code>.
             </p>
           </div>
 
           <div class="flex flex-wrap items-center gap-2 shrink-0">
             <a
+              id="lyqa-header-playlist-link"
               href="https://www.youtube.com/playlist?list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m"
               target="_blank"
               rel="noopener noreferrer"
@@ -811,7 +812,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-3.5 items-center rounded-2xl border border-slate-200 bg-slate-50/80 p-3.5">
           <div class="lg:col-span-7 flex flex-wrap items-center gap-1.5" role="group" aria-label="Exam Level Tabs">
             <button type="button" data-lyqa-level="ALL" class="lyqa-level-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-blue-700 text-white cursor-pointer">
-              All Topics (74)
+              All Topics (<span id="lyqa-level-all-count">159</span>)
             </button>
             <button type="button" data-lyqa-level="CSE Professional" class="lyqa-level-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 cursor-pointer">
               CSE Professional
@@ -824,7 +825,7 @@
           <div class="lg:col-span-5 space-y-1.5">
             <div class="flex items-center justify-between gap-2 text-xs">
               <span class="font-bold text-emerald-900">
-                Watched Progress: <span id="lyqa-watched-count">0</span> / <span id="lyqa-total-count">74</span> (<span id="lyqa-progress-pct">0%</span>)
+                Watched Progress: <span id="lyqa-watched-count">0</span> / <span id="lyqa-total-count">159</span> (<span id="lyqa-progress-pct">0%</span>)
               </span>
               <button
                 id="btn-clear-lyqa-watched"
@@ -844,32 +845,38 @@
         <div class="space-y-3">
           <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="CSE Subject Categories">
             <button type="button" data-lyqa-cat="ALL" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white cursor-pointer">
-              All Categories (74)
+              All Categories (<span id="lyqa-cat-all-count">159</span>)
             </button>
             <button type="button" data-lyqa-cat="Grammar & Correct Usage" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
               Grammar &amp; Correct Usage
             </button>
-            <button type="button" data-lyqa-cat="Verbal Ability" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
-              Verbal Ability
+            <button type="button" data-lyqa-cat="Vocabulary" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
+              Vocabulary
             </button>
-            <button type="button" data-lyqa-cat="Numerical Ability" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
-              Numerical Ability
+            <button type="button" data-lyqa-cat="Paragraph Organization" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
+              Paragraph Organization
             </button>
-            <button type="button" data-lyqa-cat="Analytical Ability" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
-              Analytical Ability
+            <button type="button" data-lyqa-cat="Reading Comprehension" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
+              Reading Comprehension
             </button>
-            <button type="button" data-lyqa-cat="Clerical Ability" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
-              Clerical Ability
+            <button type="button" data-lyqa-cat="Analogy" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
+              Analogy
             </button>
-            <button type="button" data-lyqa-cat="General Information" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
-              General Information
+            <button type="button" data-lyqa-cat="Logic" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
+              Logic
+            </button>
+            <button type="button" data-lyqa-cat="Numerical Reasoning: Percentage" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
+              Numerical: Percentage
+            </button>
+            <button type="button" data-lyqa-cat="Numerical Reasoning: Math Operations" class="lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer">
+              Numerical: Math Operations
             </button>
           </div>
 
           <input
             id="lyqa-search"
             type="text"
-            placeholder="Search by lesson number (e.g., Lesson 14), video ID (e.g., R3lA2LETu1g), or keyword..."
+            placeholder="Search by topic (e.g., Vocabulary, Logic, Percentage), lesson #, video ID, or keyword..."
             class="w-full px-3.5 py-2 text-sm border border-slate-300 rounded-xl"
           />
         </div>
@@ -910,7 +917,7 @@
                 <button
                   id="btn-toggle-embed-fallback"
                   type="button"
-                  class="px-3 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer"
+                  class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 cursor-pointer"
                 >
                   Fallback Card
                 </button>
@@ -932,7 +939,7 @@
                 id="yt-player-frame"
                 class="w-full h-full border-0"
                 src="https://www.youtube.com/embed/R3lA2LETu1g?rel=0"
-                title="Team Lyqa Grammar &amp; Correct Usage Video Player"
+                title="Team Lyqa CSE Video Player"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen
@@ -946,8 +953,8 @@
                   <img
                     id="lyqa-fallback-thumb"
                     src="https://i.ytimg.com/vi/R3lA2LETu1g/hqdefault.jpg"
-                    alt="Selected Team Lyqa Grammar Lesson Thumbnail"
-                    onerror="this.onerror=null; this.src='https://placehold.co/320x180/0f172a/f8fafc?text=Team+Lyqa+Grammar';"
+                    alt="Selected Team Lyqa Lesson Thumbnail"
+                    onerror="this.onerror=null; this.src='https://placehold.co/320x180/0f172a/f8fafc?text=Team+Lyqa+CSE';"
                     class="w-full h-full object-cover"
                   />
                 </div>
@@ -986,7 +993,7 @@
             <div class="rounded-xl bg-slate-900/90 border border-slate-800 p-3.5 space-y-1">
               <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Lesson Focus &amp; Embed Details</div>
               <p id="lyqa-desk-summary" class="text-xs sm:text-sm text-slate-200">
-                Team Lyqa Grammar &amp; Correct Usage Playlist (PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m) — Lesson 1 of 74.
+                Team Lyqa Grammar &amp; Correct Usage Playlist (PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m) — Lesson 1.
               </p>
             </div>
           </div>
@@ -995,11 +1002,11 @@
           <aside class="lg:col-span-4 rounded-2xl border border-slate-200 bg-slate-50/70 p-3.5 sm:p-4 space-y-3">
             <div class="flex items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
               <div>
-                <h3 class="text-sm font-extrabold uppercase tracking-wider text-slate-900">
-                  Grammar Playlist (74)
+                <h3 id="lyqa-sidebar-heading" class="text-sm font-extrabold uppercase tracking-wider text-slate-900">
+                  CSE Playlist (<span id="lyqa-sidebar-total">159</span>)
                 </h3>
                 <p id="lyqa-playlist-count" class="text-xs text-slate-600">
-                  Showing 74 of 74 lessons
+                  Showing 159 of 159 lessons
                 </p>
               </div>
               <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-100 text-blue-800">
@@ -1041,132 +1048,296 @@
         FORM_DATA: 'cse_studio_csform100_v2',
         FEEDBACK: 'cse_studio_feedback_v2',
         PASSERS: 'cse_studio_top10_passers_2020_2025_v2',
-        LYQA_WATCHED: 'cse_studio_lyqa_grammar74_watched_v1',
+        LYQA_WATCHED: 'cse_studio_lyqa_cse_watched_v2',
         MODE: 'cse_studio_mode_v2'
       };
 
-      /* Raw 75-item Team Lyqa Grammar & Correct Usage playlist URLs provided by the user */
-      const RAW_GRAMMAR_PLAYLIST_URLS = [
-        'https://www.youtube.com/watch?v=R3lA2LETu1g&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=1&pp=iAQB',
-        'https://www.youtube.com/watch?v=NQOEAo9pWKY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=2&pp=iAQB',
-        'https://www.youtube.com/watch?v=pWOZZCi_tKo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=3&pp=iAQB',
-        'https://www.youtube.com/watch?v=ziCJeREnTKk&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=4&pp=iAQB',
-        'https://www.youtube.com/watch?v=15NgAMXhqrw&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=5&pp=iAQB',
-        'https://www.youtube.com/watch?v=8W6IXLKZXWQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=6&pp=iAQB',
-        'https://www.youtube.com/watch?v=vxRCpICw2hY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=7&pp=iAQB',
-        'https://www.youtube.com/watch?v=rsT8zL4KuP0&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=8&pp=iAQB',
-        'https://www.youtube.com/watch?v=a3DRdUbti0I&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=9&pp=iAQB',
-        'https://www.youtube.com/watch?v=Tlh1zRxwDL4&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=10&pp=iAQB',
-        'https://www.youtube.com/watch?v=VDZYxWFSmTo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=11&pp=iAQB',
-        'https://www.youtube.com/watch?v=ttlMpR0bCd4&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=12&pp=iAQB',
-        'https://www.youtube.com/watch?v=oS5N16hU-vo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=13&pp=iAQB0gcJCagIAYcqIYzv',
-        'https://www.youtube.com/watch?v=vPFh7RhWkgQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=14&pp=iAQB0gcJCagIAYcqIYzv',
-        'https://www.youtube.com/watch?v=Nf7MWQGwO5o&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=15&pp=iAQB',
-        'https://www.youtube.com/watch?v=pxMW_xJF29c&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=16&pp=iAQB0gcJCagIAYcqIYzv',
-        'https://www.youtube.com/watch?v=_XWByyVT_uE&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=18&pp=iAQB',
-        'https://www.youtube.com/watch?v=dvDfBeUSSwA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=19&pp=iAQB',
-        'https://www.youtube.com/watch?v=AszhxZ-VmOM&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=20&pp=iAQB',
-        'https://www.youtube.com/watch?v=AszhxZ-VmOM&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=20&pp=iAQB',
-        'https://www.youtube.com/watch?v=BjnjhbLeC6k&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=21&pp=iAQB',
-        'https://www.youtube.com/watch?v=u10g3GUGwxY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=22&pp=iAQB',
-        'https://www.youtube.com/watch?v=VWJPD877qpQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=23&pp=iAQB',
-        'https://www.youtube.com/watch?v=hR-PbcgKFt0&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=24&pp=iAQB',
-        'https://www.youtube.com/watch?v=rqTkt7dnm34&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=25&pp=iAQB',
-        'https://www.youtube.com/watch?v=zJo24Z4sB2k&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=26&pp=iAQB',
-        'https://www.youtube.com/watch?v=5LZuBpMXVqc&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=27&pp=iAQB',
-        'https://www.youtube.com/watch?v=MhccDEII_1w&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=28&pp=iAQB',
-        'https://www.youtube.com/watch?v=16oL0qCDJ3Q&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=29&pp=iAQB',
-        'https://www.youtube.com/watch?v=HdesBBnXvC4&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=30&pp=iAQB',
-        'https://www.youtube.com/watch?v=3u405eiJiEU&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=31&pp=iAQB',
-        'https://www.youtube.com/watch?v=havfe38OKc8&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=32&pp=iAQB',
-        'https://www.youtube.com/watch?v=s9GQSjYgV3U&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=33&pp=iAQB',
-        'https://www.youtube.com/watch?v=fTN9i4ZOsr4&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=34&pp=iAQB',
-        'https://www.youtube.com/watch?v=DdRO0WlIvHA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=35&pp=iAQB',
-        'https://www.youtube.com/watch?v=WhVGw81iC_Y&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=36&pp=iAQB',
-        'https://www.youtube.com/watch?v=fsQtPfIU0AA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=37&pp=iAQB0gcJCagIAYcqIYzv',
-        'https://www.youtube.com/watch?v=vRhH4qZeBKY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=38&pp=iAQB',
-        'https://www.youtube.com/watch?v=yLiQ8kl4Qs8&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=39&pp=iAQB',
-        'https://www.youtube.com/watch?v=Nl2rv-A44mQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=40&pp=iAQB',
-        'https://www.youtube.com/watch?v=bORVLVUVomw&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=41&pp=iAQB',
-        'https://www.youtube.com/watch?v=Fazx9T3DZQ8&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=42&pp=iAQB',
-        'https://www.youtube.com/watch?v=942qtY6DVrs&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=43&pp=iAQB',
-        'https://www.youtube.com/watch?v=M5GwkpiOmW8&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=44&pp=iAQB',
-        'https://www.youtube.com/watch?v=bbNXDLx1D0M&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=45&pp=iAQB',
-        'https://www.youtube.com/watch?v=UTBVKZ8q_2s&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=46&pp=iAQB',
-        'https://www.youtube.com/watch?v=er2boEHVRsQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=47&pp=iAQB',
-        'https://www.youtube.com/watch?v=ZIXfPXBMw7M&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=48&pp=iAQB0gcJCagIAYcqIYzv',
-        'https://www.youtube.com/watch?v=TWIUu3SydAI&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=49&pp=iAQB',
-        'https://www.youtube.com/watch?v=HxDcafLKonY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=50&pp=iAQB',
-        'https://www.youtube.com/watch?v=Wfr0hX_Dgg0&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=51&pp=iAQB',
-        'https://www.youtube.com/watch?v=Xge2t8tnwrU&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=52&pp=iAQB',
-        'https://www.youtube.com/watch?v=Kt_BOZLDMag&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=53&pp=iAQB',
-        'https://www.youtube.com/watch?v=XNy-odFNDfc&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=54&pp=iAQB',
-        'https://www.youtube.com/watch?v=C3qqsFoDPRk&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=55&pp=iAQB0gcJCagIAYcqIYzv',
-        'https://www.youtube.com/watch?v=CchFJhigfQQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=56&pp=iAQB',
-        'https://www.youtube.com/watch?v=LXe7qZfs-VY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=57&pp=iAQB0gcJCagIAYcqIYzv',
-        'https://www.youtube.com/watch?v=8fj8UE3dG4g&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=58&pp=iAQB',
-        'https://www.youtube.com/watch?v=9QEoLxqJ8_g&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=59&pp=iAQB',
-        'https://www.youtube.com/watch?v=Z7_ghZkhYnE&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=60&pp=iAQB',
-        'https://www.youtube.com/watch?v=gx7FBpQb9VM&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=61&pp=iAQB',
-        'https://www.youtube.com/watch?v=zziVRHc2KKA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=62&pp=iAQB',
-        'https://www.youtube.com/watch?v=4Jkha-Dr440&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=63&pp=iAQB',
-        'https://www.youtube.com/watch?v=gKGpjcPjS18&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=64&pp=iAQB',
-        'https://www.youtube.com/watch?v=hDQXCOyZpkQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=65&pp=iAQB',
-        'https://www.youtube.com/watch?v=ACnFXTdLHyY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=66&pp=iAQB',
-        'https://www.youtube.com/watch?v=TEXsRyLpP9k&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=67&pp=iAQB',
-        'https://www.youtube.com/watch?v=A9zHVXmRqiA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=68&pp=iAQB',
-        'https://www.youtube.com/watch?v=55TuI2_2mAo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=69&pp=iAQB',
-        'https://www.youtube.com/watch?v=zJH3u0jS620&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=70&pp=iAQB',
-        'https://www.youtube.com/watch?v=_AeYYtvVacA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=71&pp=iAQB',
-        'https://www.youtube.com/watch?v=vyNS7AlqkxU&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=72&pp=iAQB',
-        'https://www.youtube.com/watch?v=lwOfRCwet_I&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=73&pp=iAQB',
-        'https://www.youtube.com/watch?v=SAEdCQQzteU&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=74&pp=iAQB',
-        'https://www.youtube.com/watch?v=TyhTzYRbRlo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=75&pp=iAQB'
+      /* Team Lyqa Topic Groups: Existing Grammar & Correct Usage + New CSE Professional Topics */
+      const LYQA_TOPIC_GROUPS = [
+        {
+          category: 'Grammar & Correct Usage',
+          level: 'CSE Professional',
+          defaultPlaylistUrl: 'https://www.youtube.com/playlist?list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m',
+          urls: [
+            'https://www.youtube.com/watch?v=R3lA2LETu1g&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=1&pp=iAQB',
+            'https://www.youtube.com/watch?v=NQOEAo9pWKY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=2&pp=iAQB',
+            'https://www.youtube.com/watch?v=pWOZZCi_tKo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=3&pp=iAQB',
+            'https://www.youtube.com/watch?v=ziCJeREnTKk&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=4&pp=iAQB',
+            'https://www.youtube.com/watch?v=15NgAMXhqrw&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=5&pp=iAQB',
+            'https://www.youtube.com/watch?v=8W6IXLKZXWQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=6&pp=iAQB',
+            'https://www.youtube.com/watch?v=vxRCpICw2hY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=7&pp=iAQB',
+            'https://www.youtube.com/watch?v=rsT8zL4KuP0&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=8&pp=iAQB',
+            'https://www.youtube.com/watch?v=a3DRdUbti0I&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=9&pp=iAQB',
+            'https://www.youtube.com/watch?v=Tlh1zRxwDL4&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=10&pp=iAQB',
+            'https://www.youtube.com/watch?v=VDZYxWFSmTo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=11&pp=iAQB',
+            'https://www.youtube.com/watch?v=ttlMpR0bCd4&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=12&pp=iAQB',
+            'https://www.youtube.com/watch?v=oS5N16hU-vo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=13&pp=iAQB0gcJCagIAYcqIYzv',
+            'https://www.youtube.com/watch?v=vPFh7RhWkgQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=14&pp=iAQB0gcJCagIAYcqIYzv',
+            'https://www.youtube.com/watch?v=Nf7MWQGwO5o&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=15&pp=iAQB',
+            'https://www.youtube.com/watch?v=pxMW_xJF29c&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=16&pp=iAQB0gcJCagIAYcqIYzv',
+            'https://www.youtube.com/watch?v=_XWByyVT_uE&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=18&pp=iAQB',
+            'https://www.youtube.com/watch?v=dvDfBeUSSwA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=19&pp=iAQB',
+            'https://www.youtube.com/watch?v=AszhxZ-VmOM&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=20&pp=iAQB',
+            'https://www.youtube.com/watch?v=AszhxZ-VmOM&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=20&pp=iAQB',
+            'https://www.youtube.com/watch?v=BjnjhbLeC6k&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=21&pp=iAQB',
+            'https://www.youtube.com/watch?v=u10g3GUGwxY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=22&pp=iAQB',
+            'https://www.youtube.com/watch?v=VWJPD877qpQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=23&pp=iAQB',
+            'https://www.youtube.com/watch?v=hR-PbcgKFt0&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=24&pp=iAQB',
+            'https://www.youtube.com/watch?v=rqTkt7dnm34&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=25&pp=iAQB',
+            'https://www.youtube.com/watch?v=zJo24Z4sB2k&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=26&pp=iAQB',
+            'https://www.youtube.com/watch?v=5LZuBpMXVqc&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=27&pp=iAQB',
+            'https://www.youtube.com/watch?v=MhccDEII_1w&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=28&pp=iAQB',
+            'https://www.youtube.com/watch?v=16oL0qCDJ3Q&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=29&pp=iAQB',
+            'https://www.youtube.com/watch?v=HdesBBnXvC4&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=30&pp=iAQB',
+            'https://www.youtube.com/watch?v=3u405eiJiEU&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=31&pp=iAQB',
+            'https://www.youtube.com/watch?v=havfe38OKc8&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=32&pp=iAQB',
+            'https://www.youtube.com/watch?v=s9GQSjYgV3U&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=33&pp=iAQB',
+            'https://www.youtube.com/watch?v=fTN9i4ZOsr4&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=34&pp=iAQB',
+            'https://www.youtube.com/watch?v=DdRO0WlIvHA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=35&pp=iAQB',
+            'https://www.youtube.com/watch?v=WhVGw81iC_Y&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=36&pp=iAQB',
+            'https://www.youtube.com/watch?v=fsQtPfIU0AA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=37&pp=iAQB0gcJCagIAYcqIYzv',
+            'https://www.youtube.com/watch?v=vRhH4qZeBKY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=38&pp=iAQB',
+            'https://www.youtube.com/watch?v=yLiQ8kl4Qs8&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=39&pp=iAQB',
+            'https://www.youtube.com/watch?v=Nl2rv-A44mQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=40&pp=iAQB',
+            'https://www.youtube.com/watch?v=bORVLVUVomw&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=41&pp=iAQB',
+            'https://www.youtube.com/watch?v=Fazx9T3DZQ8&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=42&pp=iAQB',
+            'https://www.youtube.com/watch?v=942qtY6DVrs&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=43&pp=iAQB',
+            'https://www.youtube.com/watch?v=M5GwkpiOmW8&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=44&pp=iAQB',
+            'https://www.youtube.com/watch?v=bbNXDLx1D0M&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=45&pp=iAQB',
+            'https://www.youtube.com/watch?v=UTBVKZ8q_2s&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=46&pp=iAQB',
+            'https://www.youtube.com/watch?v=er2boEHVRsQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=47&pp=iAQB',
+            'https://www.youtube.com/watch?v=ZIXfPXBMw7M&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=48&pp=iAQB0gcJCagIAYcqIYzv',
+            'https://www.youtube.com/watch?v=TWIUu3SydAI&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=49&pp=iAQB',
+            'https://www.youtube.com/watch?v=HxDcafLKonY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=50&pp=iAQB',
+            'https://www.youtube.com/watch?v=Wfr0hX_Dgg0&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=51&pp=iAQB',
+            'https://www.youtube.com/watch?v=Xge2t8tnwrU&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=52&pp=iAQB',
+            'https://www.youtube.com/watch?v=Kt_BOZLDMag&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=53&pp=iAQB',
+            'https://www.youtube.com/watch?v=XNy-odFNDfc&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=54&pp=iAQB',
+            'https://www.youtube.com/watch?v=C3qqsFoDPRk&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=55&pp=iAQB0gcJCagIAYcqIYzv',
+            'https://www.youtube.com/watch?v=CchFJhigfQQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=56&pp=iAQB',
+            'https://www.youtube.com/watch?v=LXe7qZfs-VY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=57&pp=iAQB0gcJCagIAYcqIYzv',
+            'https://www.youtube.com/watch?v=8fj8UE3dG4g&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=58&pp=iAQB',
+            'https://www.youtube.com/watch?v=9QEoLxqJ8_g&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=59&pp=iAQB',
+            'https://www.youtube.com/watch?v=Z7_ghZkhYnE&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=60&pp=iAQB',
+            'https://www.youtube.com/watch?v=gx7FBpQb9VM&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=61&pp=iAQB',
+            'https://www.youtube.com/watch?v=zziVRHc2KKA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=62&pp=iAQB',
+            'https://www.youtube.com/watch?v=4Jkha-Dr440&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=63&pp=iAQB',
+            'https://www.youtube.com/watch?v=gKGpjcPjS18&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=64&pp=iAQB',
+            'https://www.youtube.com/watch?v=hDQXCOyZpkQ&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=65&pp=iAQB',
+            'https://www.youtube.com/watch?v=ACnFXTdLHyY&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=66&pp=iAQB',
+            'https://www.youtube.com/watch?v=TEXsRyLpP9k&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=67&pp=iAQB',
+            'https://www.youtube.com/watch?v=A9zHVXmRqiA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=68&pp=iAQB',
+            'https://www.youtube.com/watch?v=55TuI2_2mAo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=69&pp=iAQB',
+            'https://www.youtube.com/watch?v=zJH3u0jS620&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=70&pp=iAQB',
+            'https://www.youtube.com/watch?v=_AeYYtvVacA&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=71&pp=iAQB',
+            'https://www.youtube.com/watch?v=vyNS7AlqkxU&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=72&pp=iAQB',
+            'https://www.youtube.com/watch?v=lwOfRCwet_I&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=73&pp=iAQB',
+            'https://www.youtube.com/watch?v=SAEdCQQzteU&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=74&pp=iAQB',
+            'https://www.youtube.com/watch?v=TyhTzYRbRlo&list=PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m&index=75&pp=iAQB'
+          ]
+        },
+        {
+          category: 'Vocabulary',
+          level: 'CSE Professional',
+          defaultPlaylistUrl: 'https://www.youtube.com/playlist?list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-',
+          urls: [
+            'https://www.youtube.com/watch?v=Nf7MWQGwO5o&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=2&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=-X1iw0RtEeI&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=3&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=LvBazb4AVxA&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=4&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=LvBazb4AVxA&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=4&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=HM6GIhcY088&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=5&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=-j4rdXVTi4U&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=6&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=1MeolvGXIZE&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=7&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=9ejC-2qHCWM&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=8&pp=iAQB0gcJCbIIAYcqIYzvmAkA',
+            'https://www.youtube.com/watch?v=nTmLQQJxhY8&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=9&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=YING2dIK7Ss&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=10&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=PBj-ZulWkV0&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=12&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=iZkoX1UG4Xk&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=13&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=tn33w6fpKX4&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=14&pp=iAQB0gcJCbIIAYcqIYzvmAkA',
+            'https://www.youtube.com/watch?v=y2rQhdS2cBE&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=16&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=4yLAPHyRB-M&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=17&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=RfJot0nDUsI&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=19&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=Crc368WL5es&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=20&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=MdN9fIonnPk&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=21&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=Eoh2IEadtYM&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=22&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=MTLBYRGsKTk&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=23&pp=iAQB0gcJCbIIAYcqIYzvmAkA',
+            'https://www.youtube.com/watch?v=pFIpjDj0TH8&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=24&pp=iAQB0gcJCbIIAYcqIYzvmAkA',
+            'https://www.youtube.com/watch?v=TU0l5_VGjrM&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=25&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=NziYZpndzvM&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=26&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=sX_KE_e7JjA&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=27&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=a3DRdUbti0I&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=29&pp=iAQBmAkA',
+            'https://www.youtube.com/watch?v=VDZYxWFSmTo&list=PLtQqxDEgSqMAEmiTs-9BWuUyez1COhz3-&index=30&pp=iAQBmAkA'
+          ]
+        },
+        {
+          category: 'Paragraph Organization',
+          level: 'CSE Professional',
+          defaultPlaylistUrl: 'https://www.youtube.com/playlist?list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn',
+          urls: [
+            'https://www.youtube.com/watch?v=odc-7bXufE0&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=1&pp=iAQB',
+            'https://www.youtube.com/watch?v=HdesBBnXvC4&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=2&pp=iAQB',
+            'https://www.youtube.com/watch?v=3u405eiJiEU&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=3&pp=iAQB',
+            'https://www.youtube.com/watch?v=BjnjhbLeC6k&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=4&pp=iAQB',
+            'https://www.youtube.com/watch?v=rsT8zL4KuP0&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=5&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=oS5N16hU-vo&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=6&pp=iAQB',
+            'https://www.youtube.com/watch?v=WhVGw81iC_Y&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=7&pp=iAQB',
+            'https://www.youtube.com/watch?v=fsQtPfIU0AA&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=8&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=yLiQ8kl4Qs8&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=9&pp=iAQB',
+            'https://www.youtube.com/watch?v=tI5Xza2slXE&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=10&pp=iAQB',
+            'https://www.youtube.com/watch?v=7gJVvSmRPBM&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=11&pp=iAQB',
+            'https://www.youtube.com/watch?v=LyUP678GYzA&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=12&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=25v4Mue1MpM&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=13&pp=iAQB',
+            'https://www.youtube.com/watch?v=BeDQj37k2ws&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=14&pp=iAQB',
+            'https://www.youtube.com/watch?v=_AeYYtvVacA&list=PLtQqxDEgSqMBpFw0uoDAMlCSupJLvZ4Bn&index=15&pp=iAQB',
+            'https://www.youtube.com/watch?v=5uOrbV4j1QA&pp=ygUnY3NlIHBhcmFncmFwaCBvcmdhbml6YXRpb24gYnkgdGVhbSBseXFh'
+          ]
+        },
+        {
+          category: 'Reading Comprehension',
+          level: 'CSE Professional',
+          defaultPlaylistUrl: 'https://www.youtube.com/playlist?list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ',
+          urls: [
+            'https://www.youtube.com/watch?v=tp5-KdErrFc&pp=ygUicmVhZGluZyBjb21wcmVoZW5zaW9uIGJ5IHRlYW0gbHlxYQ%3D%3D',
+            'https://www.youtube.com/watch?v=XNy-odFNDfc&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=2&pp=iAQB',
+            'https://www.youtube.com/watch?v=XNy-odFNDfc&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=2&pp=iAQB',
+            'https://www.youtube.com/watch?v=vPFh7RhWkgQ&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=4&pp=iAQB',
+            'https://www.youtube.com/watch?v=Nf7MWQGwO5o&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=5&pp=iAQB',
+            'https://www.youtube.com/watch?v=zJo24Z4sB2k&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=6&pp=iAQB',
+            'https://www.youtube.com/watch?v=ALhS150Uf2M&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=7&pp=iAQB',
+            'https://www.youtube.com/watch?v=8GxokW4LnkM&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=8&pp=iAQB',
+            'https://www.youtube.com/watch?v=TUqadYGTkQE&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=9&pp=iAQB',
+            'https://www.youtube.com/watch?v=CMq3Tj-8o44&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=10&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=BCtE3TjaHaQ&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=11&pp=iAQB',
+            'https://www.youtube.com/watch?v=p4Weh5KyXSo&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=12&pp=iAQB',
+            'https://www.youtube.com/watch?v=TWIUu3SydAI&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=13&pp=iAQB',
+            'https://www.youtube.com/watch?v=2_lEtCU3euQ&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=14&pp=iAQB',
+            'https://www.youtube.com/watch?v=3hy0ip6GjAY&list=PLtQqxDEgSqMCNv93o2PpL91ke4pXruFBQ&index=15&pp=iAQB'
+          ]
+        },
+        {
+          category: 'Analogy',
+          level: 'CSE Professional',
+          defaultPlaylistUrl: 'https://www.youtube.com/watch?v=1Dns0UHYswo&t=6s&pp=ygUVY3NlIGFuYWxvZ3kgdGVhbSBseXFh',
+          urls: [
+            'https://www.youtube.com/watch?v=1Dns0UHYswo&t=6s&pp=ygUVY3NlIGFuYWxvZ3kgdGVhbSBseXFh'
+          ]
+        },
+        {
+          category: 'Logic',
+          level: 'CSE Professional',
+          defaultPlaylistUrl: 'https://www.youtube.com/playlist?list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P',
+          urls: [
+            'https://www.youtube.com/watch?v=s_l7-S6EnTU&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=1&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=e6LOioDYzQU&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=2&pp=iAQB',
+            'https://www.youtube.com/watch?v=q2VuVdjkbVM&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=3&pp=iAQB',
+            'https://www.youtube.com/watch?v=91RC11ax2ag&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=4&pp=iAQB',
+            'https://www.youtube.com/watch?v=1vwIyMj4Ekg&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=5&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=7VQxq7YHSbk&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=6&pp=iAQB',
+            'https://www.youtube.com/watch?v=DuQ2LX14Y3w&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=7&pp=iAQB',
+            'https://www.youtube.com/watch?v=wa6oXW_ym6Q&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=8&pp=iAQB',
+            'https://www.youtube.com/watch?v=F72tyUJGkGk&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=9&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=1BjNiUVIGgA&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=10&pp=iAQB',
+            'https://www.youtube.com/watch?v=StZDFTexMb8&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=11&pp=iAQB',
+            'https://www.youtube.com/watch?v=bEY4HLt93xA&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=12&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=ZUfrHAZl5E8&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=13&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=RtXDmYqT-OA&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=14&pp=iAQB',
+            'https://www.youtube.com/watch?v=uFqob9suWFw&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=15&pp=iAQB',
+            'https://www.youtube.com/watch?v=fJZKXinWydo&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=16&pp=iAQB',
+            'https://www.youtube.com/watch?v=Vu2nYmqFHM4&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=17&pp=iAQB0gcJCbEIAYcqIYzv',
+            'https://www.youtube.com/watch?v=1j1gAhBAWxI&list=PLtQqxDEgSqMBt5xStAfEn_rx0yVsl5q2P&index=18&pp=iAQB',
+            'https://www.youtube.com/watch?v=1Dns0UHYswo&t=6s&pp=ygUYY3NlIGFuYWxvZ3kgYnkgdGVhbSBseXFh'
+          ]
+        },
+        {
+          category: 'Numerical Reasoning: Percentage',
+          level: 'CSE Professional',
+          defaultPlaylistUrl: 'https://www.youtube.com/playlist?list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp',
+          urls: [
+            'https://www.youtube.com/watch?v=WqocdHm5yBw&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=1&pp=iAQB',
+            'https://www.youtube.com/watch?v=LNKu3B3UOrk&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=2&pp=iAQB',
+            'https://www.youtube.com/watch?v=rqv5_YsG0GQ&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=3&pp=iAQB',
+            'https://www.youtube.com/watch?v=zTxlA05DOYI&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=4&pp=iAQB',
+            'https://www.youtube.com/watch?v=8xysfXf--js&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=5&pp=iAQB',
+            'https://www.youtube.com/watch?v=mG_z-RUP8kw&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=6&pp=iAQB',
+            'https://www.youtube.com/watch?v=SAkMg4x2mqs&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=7&pp=iAQB',
+            'https://www.youtube.com/watch?v=J6hF8i5SdLE&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=8&pp=iAQB',
+            'https://www.youtube.com/watch?v=ABrf1Z-JNtg&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=9&pp=iAQB',
+            'https://www.youtube.com/watch?v=8Man1ysz1TI&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=10&pp=iAQB',
+            'https://www.youtube.com/watch?v=V4CmgdPhVc4&list=PLtQqxDEgSqMD-iwx521uV0FfLkLNMAOPp&index=11&pp=iAQB'
+          ]
+        },
+        {
+          category: 'Numerical Reasoning: Math Operations',
+          level: 'CSE Professional',
+          defaultPlaylistUrl: 'https://www.youtube.com/playlist?list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx',
+          urls: [
+            'https://www.youtube.com/watch?v=VoPXUifJcDI&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=1&pp=iAQB',
+            'https://www.youtube.com/watch?v=daY_mbmBXRk&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=2&pp=iAQB',
+            'https://www.youtube.com/watch?v=2EX-Uo3vjIs&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=3&pp=iAQB',
+            'https://www.youtube.com/watch?v=dGg26B_pocY&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=4&pp=iAQB',
+            'https://www.youtube.com/watch?v=slcsr8rYVu4&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=5&pp=iAQB',
+            'https://www.youtube.com/watch?v=wMAOhRYiGxo&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=6&pp=iAQB',
+            'https://www.youtube.com/watch?v=g3M9ssmbDw4&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=7&pp=iAQB',
+            'https://www.youtube.com/watch?v=WqocdHm5yBw&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=8&pp=iAQB',
+            'https://www.youtube.com/watch?v=47-d65aXcqo&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=9&pp=iAQB',
+            'https://www.youtube.com/watch?v=hgpCQUyUjZU&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=10&pp=iAQB',
+            'https://www.youtube.com/watch?v=9mBTzSWFt0U&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=11&pp=iAQB',
+            'https://www.youtube.com/watch?v=7DrH9e1cLsQ&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=12&pp=iAQB',
+            'https://www.youtube.com/watch?v=iXWgQ_twzcc&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=13&pp=iAQB',
+            'https://www.youtube.com/watch?v=4YswnWCiCU0&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=14&pp=iAQB',
+            'https://www.youtube.com/watch?v=c5_JwAAA1Os&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=15&pp=iAQB',
+            'https://www.youtube.com/watch?v=4xA6z7TuJrE&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=16&pp=iAQB',
+            'https://www.youtube.com/watch?v=WxWTH2OEhic&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=17&pp=iAQB',
+            'https://www.youtube.com/watch?v=CeTFTDcAzVk&list=PLtQqxDEgSqMBl-bOpOT4bRChT2UndGLSx&index=18&pp=iAQB'
+          ]
+        }
       ];
 
-      /* Parse and deduplicate into the 74 unique Team Lyqa Grammar & Correct Usage lessons */
-      function buildUniqueGrammarTopics(rawUrls) {
-        const seenVideoIds = new Set();
+      /* Parse and deduplicate each topic group while preserving exact lesson numbering */
+      function buildUniqueLyqaTopics(groups) {
         const uniqueItems = [];
 
-        rawUrls.forEach((rawUrl) => {
-          try {
-            const parsed = new URL(rawUrl.trim());
-            const videoId = (parsed.searchParams.get('v') || '').replace(/[^a-zA-Z0-9_-]/g, '');
-            const playlistId = (parsed.searchParams.get('list') || '').replace(/[^a-zA-Z0-9_-]/g, '');
-            const playlistIndex = parsed.searchParams.get('index') || '';
+        groups.forEach((group, groupIdx) => {
+          const seenVideoIds = new Set();
+          let lessonNum = 1;
 
-            if (!videoId || seenVideoIds.has(videoId)) {
-              return;
+          (group.urls || []).forEach((rawUrl) => {
+            try {
+              const parsed = new URL(rawUrl.trim());
+              const videoId = (parsed.searchParams.get('v') || '').replace(/[^a-zA-Z0-9_-]/g, '');
+              const playlistId = (parsed.searchParams.get('list') || '').replace(/[^a-zA-Z0-9_-]/g, '');
+              const playlistIndex = parsed.searchParams.get('index') || '';
+
+              if (!videoId || seenVideoIds.has(videoId)) {
+                return;
+              }
+              seenVideoIds.add(videoId);
+
+              uniqueItems.push({
+                id: `lyqa-${groupIdx}-${lessonNum}-${videoId}`,
+                lessonNumber: lessonNum,
+                playlistIndex: playlistIndex || String(lessonNum),
+                level: group.level || 'CSE Professional',
+                category: group.category,
+                videoId,
+                playlistId,
+                playlistUrl: group.defaultPlaylistUrl || rawUrl,
+                duration: `${group.category} • Lesson ${lessonNum}`,
+                title: `${group.category} — Lesson ${lessonNum}${playlistIndex ? ` (Playlist #${playlistIndex})` : ''}`,
+                url: rawUrl,
+                summary: `Team Lyqa ${group.level} (${group.category}) — Lesson ${lessonNum} (Video ID: ${videoId}${playlistId ? `, Playlist: ${playlistId}` : ''}).`
+              });
+              lessonNum += 1;
+            } catch (err) {
+              // Skip malformed URL if any
             }
-            seenVideoIds.add(videoId);
-
-            const lessonNum = uniqueItems.length + 1;
-            const level = lessonNum % 2 === 1 ? 'CSE Professional' : 'CSE Sub-Professional';
-            const category = lessonNum % 3 === 0 ? 'Verbal Ability' : 'Grammar & Correct Usage';
-
-            uniqueItems.push({
-              id: `lyqa-grammar-${lessonNum}-${videoId}`,
-              lessonNumber: lessonNum,
-              playlistIndex: playlistIndex || String(lessonNum),
-              level,
-              category,
-              videoId,
-              playlistId,
-              duration: `Lesson ${lessonNum}`,
-              title: `Grammar & Correct Usage — Lesson ${lessonNum}${playlistIndex ? ` (Playlist #${playlistIndex})` : ''}`,
-              url: rawUrl,
-              summary: `Team Lyqa Grammar & Correct Usage Playlist (PLtQqxDEgSqMB8W5L4l_mIikuFsr8IGg9m) — Lesson ${lessonNum} of 74 (Video ID: ${videoId}).`
-            });
-          } catch (err) {
-            // Skip malformed URL if any
-          }
+          });
         });
 
         return uniqueItems;
       }
 
-      const LYQA_GRAMMAR_TOPICS = buildUniqueGrammarTopics(RAW_GRAMMAR_PLAYLIST_URLS);
+      const LYQA_GRAMMAR_TOPICS = buildUniqueLyqaTopics(LYQA_TOPIC_GROUPS);
 
       /* 11 Professional + 11 Sub-Professional Topics with 5 worked examples each */
       const REVIEWER_SYLLABUS = [
@@ -2060,1777 +2231,4 @@
                 {
                   q: '1. What is the title of Republic Act No. 6713?',
                   choices: 'A. Code of Conduct and Ethical Standards for Public Officials and Employees   B. Ecological Solid Waste Management Act   C. Government Procurement Reform Act   D. Anti-Red Tape Act',
-                  solution: 'Rule: Statute Title\n[RA 6713] = Code of Conduct and Ethical Standards for Public Officials and Employees\n= A. Code of Conduct and Ethical Standards for Public Officials and Employees',
-                  answer: 'A. Code of Conduct and Ethical Standards for Public Officials and Employees'
-                },
-                {
-                  q: '2. Which norm requires putting public interest above personal interest?',
-                  choices: 'A. Commitment to public interest   B. Political neutrality   C. Simple living   D. Nationalism',
-                  solution: 'Rule: RA 6713, Sec. 4(a)\n[Commitment to public interest]\n= A. Commitment to public interest',
-                  answer: 'A. Commitment to public interest'
-                },
-                {
-                  q: '3. How should public employees treat citizens transacting in government offices?',
-                  choices: 'A. With courtesy, promptness, and respect   B. Only serve acquaintances first   C. Ignore walk-in inquiries   D. Charge extra personal fees',
-                  solution: 'Rule: RA 6713, Sec. 4(e)\n[With courtesy, promptness, and respect]\n= A. With courtesy, promptness, and respect',
-                  answer: 'A. With courtesy, promptness, and respect'
-                },
-                {
-                  q: '4. May a government clerk accept cash gifts for faster processing of papers?',
-                  choices: 'A. Yes, if small   B. No, soliciting or accepting gifts in the course of official duties is prohibited   C. Yes, on holidays   D. Yes, if voluntary',
-                  solution: 'Rule: RA 6713, Sec. 7(d)\n[Prohibited]\n= B. No, soliciting or accepting gifts in the course of official duties is prohibited',
-                  answer: 'B. No, soliciting or accepting gifts in the course of official duties is prohibited'
-                },
-                {
-                  q: '5. Which sworn statement discloses assets, liabilities, and net worth?',
-                  choices: 'A. Statement of Assets, Liabilities, and Net Worth (SALN)   B. Voter’s ID   C. Driver’s License   D. Barangay Clearance',
-                  solution: 'Rule: RA 6713, Sec. 8\n[Statement of Assets, Liabilities, and Net Worth (SALN)]\n= A. Statement of Assets, Liabilities, and Net Worth (SALN)',
-                  answer: 'A. Statement of Assets, Liabilities, and Net Worth (SALN)'
-                }
-              ],
-              aiTrick: 'Public interest, courtesy, prompt action, and zero gifts are core RA 6713 principles.'
-            }
-          ]
-        },
-        {
-          id: 'subpro-peace-hr',
-          level: 'Sub-Professional',
-          title: '10. General Information: Peace & Human Rights Issues and Concepts',
-          subtopics: [
-            {
-              id: 'subpro-peace-sub',
-              title: 'Equality, Child & Indigenous Rights & Peaceful Resolution',
-              explanation:
-                'Formula: Human rights belong to every person equally; resolve conflicts via dialogue and rule of law; [RA 8371 = IPRA]; [UNCRC = Children’s Rights].',
-              examples: [
-                {
-                  q: '1. Who is entitled to fundamental human rights?',
-                  choices: 'A. Only wealthy citizens   B. Every human being without distinction   C. Only adults over 21   D. Only government officials',
-                  solution: 'Rule: Universality of Human Rights\n[Every human being without distinction]\n= B. Every human being without distinction',
-                  answer: 'B. Every human being without distinction'
-                },
-                {
-                  q: '2. Which international treaty specifically protects the rights of children?',
-                  choices: 'A. UN Convention on the Rights of the Child (UNCRC)   B. Montreal Protocol   C. Basel Convention   D. Kyoto Protocol',
-                  solution: 'Rule: Treaty Match\n[UN Convention on the Rights of the Child (UNCRC)]\n= A. UN Convention on the Rights of the Child (UNCRC)',
-                  answer: 'A. UN Convention on the Rights of the Child (UNCRC)'
-                },
-                {
-                  q: '3. Which approach best resolves community disputes peacefully?',
-                  choices: 'A. Dialogue, mediation, and respect for the rule of law   B. Retaliation   C. Spreading rumors   D. Excluding affected groups',
-                  solution: 'Rule: Peaceful Conflict Resolution\n[Dialogue, mediation, and respect for the rule of law]\n= A. Dialogue, mediation, and respect for the rule of law',
-                  answer: 'A. Dialogue, mediation, and respect for the rule of law'
-                },
-                {
-                  q: '4. What is the Philippine law protecting Indigenous Peoples’ rights?',
-                  choices: 'A. RA 8371 (Indigenous Peoples’ Rights Act / IPRA)   B. RA 9003   C. RA 6713   D. RA 8749',
-                  solution: 'Rule: Statute Match\n[RA 8371 (Indigenous Peoples’ Rights Act / IPRA)]\n= A. RA 8371 (Indigenous Peoples’ Rights Act / IPRA)',
-                  answer: 'A. RA 8371 (Indigenous Peoples’ Rights Act / IPRA)'
-                },
-                {
-                  q: '5. When is International Human Rights Day celebrated each year?',
-                  choices: 'A. June 12   B. December 10   C. August 21   D. November 30',
-                  solution: 'Rule: Observance Date\n[December 10]\n= B. December 10',
-                  answer: 'B. December 10'
-                }
-              ],
-              aiTrick: 'Look for inclusive, non-violent, and rights-respecting options.'
-            }
-          ]
-        },
-        {
-          id: 'subpro-env',
-          level: 'Sub-Professional',
-          title: '11. General Information: Environment Management & Protection',
-          subtopics: [
-            {
-              id: 'subpro-env-sub',
-              title: '3Rs, Waste Segregation, Watersheds & Clean Water',
-              explanation:
-                'Formula: [3Rs = Reduce, Reuse, Recycle]; separate [biodegradable] from recyclable/residual/hazardous waste; protect trees and watersheds to prevent erosion and flooding.',
-              examples: [
-                {
-                  q: '1. What do the "3Rs" of ecological waste management stand for?',
-                  choices: 'A. Reduce, Reuse, Recycle   B. Remove, Replace, Reject   C. Read, Record, Report   D. Repair, Return, Refund',
-                  solution: 'Rule: 3Rs Formula\n[Reduce, Reuse, Recycle]\n= A. Reduce, Reuse, Recycle',
-                  answer: 'A. Reduce, Reuse, Recycle'
-                },
-                {
-                  q: '2. Into which waste category do fruit peelings, dried leaves, and food scraps belong?',
-                  choices: 'A. Biodegradable (Nabubulok)   B. Hazardous waste   C. Electronic waste   D. Non-recyclable plastic',
-                  solution: 'Rule: Waste Sorting\n[Biodegradable (Nabubulok)]\n= A. Biodegradable (Nabubulok)',
-                  answer: 'A. Biodegradable (Nabubulok)'
-                },
-                {
-                  q: '3. Why is planting and protecting trees along riverbanks and watersheds important?',
-                  choices: 'A. It prevents soil erosion, landslides, and severe flooding   B. It dries up rivers   C. It increases air pollution   D. It blocks rainfall',
-                  solution: 'Rule: Watershed Function\n[It prevents soil erosion, landslides, and severe flooding]\n= A. It prevents soil erosion, landslides, and severe flooding',
-                  answer: 'A. It prevents soil erosion, landslides, and severe flooding'
-                },
-                {
-                  q: '4. Which practice helps conserve paper and office resources?',
-                  choices: 'A. Printing on both sides of the paper and reusing scrap sheets for drafts   B. Printing unnecessary copies   C. Throwing unused bond paper away   D. Leaving printers running overnight',
-                  solution: 'Rule: Resource Conservation\n[Printing on both sides of the paper and reusing scrap sheets for drafts]\n= A. Printing on both sides of the paper and reusing scrap sheets for drafts',
-                  answer: 'A. Printing on both sides of the paper and reusing scrap sheets for drafts'
-                },
-                {
-                  q: '5. Which Philippine law protects clean water resources from pollution?',
-                  choices: 'A. RA 9275 (Philippine Clean Water Act of 2004)   B. RA 6713   C. RA 10173   D. RA 9184',
-                  solution: 'Rule: Statute Match\n[RA 9275 (Philippine Clean Water Act of 2004)]\n= A. RA 9275 (Philippine Clean Water Act of 2004)',
-                  answer: 'A. RA 9275 (Philippine Clean Water Act of 2004)'
-                }
-              ],
-              aiTrick: 'Segregation at source and reducing waste at the origin are foundational CSE environmental rules.'
-            }
-          ]
-        }
-      ];
-
-      /* Mock Exam Question Bank */
-      const MOCK_QUESTION_BANK = [
-        {
-          id: 'q1',
-          track: 'Professional',
-          question: 'Neither the supervisor nor the clerks ____ present during the morning briefing.',
-          options: ['is', 'are', 'was', 'has been'],
-          answer: 'are',
-          trick: 'With "neither... nor...", match the verb to the nearer subject ("clerks" = plural -> "are").'
-        },
-        {
-          id: 'q2',
-          track: 'Professional',
-          question: 'An item costs ₱1,600 after a 20% discount. What was its original price?',
-          options: ['₱1,920', '₱2,000', '₱2,400', '₱1,800'],
-          answer: '₱2,000',
-          trick: '₱1,600 is 80% (0.80) of the original price: 1600 ÷ 0.80 = 2000.'
-        },
-        {
-          id: 'q3',
-          track: 'Professional',
-          question: 'Which Republic Act establishes the Code of Conduct and Ethical Standards for Public Officials and Employees?',
-          options: ['RA 6713', 'RA 9184', 'RA 3019', 'RA 11032'],
-          answer: 'RA 6713',
-          trick: 'RA 6713 sets ethical norms, 15-day response rules, and SALN filing requirements.'
-        },
-        {
-          id: 'q4',
-          track: 'Sub-Professional',
-          question: 'In standard alphabetical filing, which name comes FIRST?',
-          options: ['Reyes, Carlo M.', 'Reyes, Carlito', 'Reyes, C.', 'Reyes-Santos, C.'],
-          answer: 'Reyes, C.',
-          trick: 'Apply "nothing before something": a single initial "C." comes before full first names starting with "Ca...".'
-        },
-        {
-          id: 'q5',
-          track: 'Sub-Professional',
-          question: 'What is 15% of 240?',
-          options: ['24', '30', '36', '48'],
-          answer: '36',
-          trick: '10% of 240 is 24; 5% is half of 24 (12); 24 + 12 = 36.'
-        },
-        {
-          id: 'q6',
-          track: 'Sub-Professional',
-          question: 'Under the 1987 Philippine Constitution, which body serves as the central personnel agency of the government?',
-          options: ['Commission on Audit', 'Civil Service Commission', 'Department of Budget and Management', 'Office of the Ombudsman'],
-          answer: 'Civil Service Commission',
-          trick: 'CSC is the constitutional central personnel agency for the civil service.'
-        }
-      ];
-
-      const EXAM_PRESETS = {
-        'pro-full': {
-          title: 'CSE Professional Full Mock Exam (3 hrs & 10 mins / 190 mins)',
-          badge: 'PRO • 190 MINS • 170 ITEMS',
-          seconds: 190 * 60,
-          count: 170,
-          track: 'Professional'
-        },
-        'subpro-full': {
-          title: 'CSE Sub-Professional Full Mock Exam (2 hrs & 40 mins / 160 mins)',
-          badge: 'SUB-PRO • 160 MINS • 165 ITEMS',
-          seconds: 160 * 60,
-          count: 165,
-          track: 'Sub-Professional'
-        },
-        'drill-30': {
-          title: '30-Minute Drill',
-          badge: '30 MINS DRILL',
-          seconds: 30 * 60,
-          count: 10,
-          track: 'All'
-        },
-        'drill-10': {
-          title: '10-Minute Drill',
-          badge: '10 MINS DRILL',
-          seconds: 10 * 60,
-          count: 5,
-          track: 'All'
-        }
-      };
-
-      /* CSC Central Office + All 17 Philippine Regions */
-      const CSC_CENTERS = [
-        {
-          region: 'CSC Central Office (CO)',
-          office: 'Civil Service Commission — Central Office (Constitution Hills)',
-          testingCenters: 'National Policy & Examination Administration (oversees CSE-PPT testing centers nationwide across all 17 regions)',
-          filingInfo: 'File at CSC Regional/Field Offices or via official CSC channels (csc.gov.ph)',
-          address: 'IBP Road, Constitution Hills, Batasan Pambansa Complex, Diliman, 1126 Quezon City, Metro Manila',
-          contact: '(02) 8931-7935 / (02) 8931-7939 / (02) 8931-8092',
-          email: 'osd@csc.gov.ph / publicaffairs@csc.gov.ph',
-          social: 'https://www.facebook.com/civilservicegovph'
-        },
-        {
-          region: '1. NCR — National Capital Region',
-          office: 'CSC Regional Office No. NCR',
-          testingCenters: 'Quezon City, City of Manila, Makati City, Pasay City, Taguig City (exact school & room assignments released prior to exam day)',
-          filingInfo: 'CSC NCR Regional Office & Field Offices / CSC eServe',
-          address: 'No. 25 Kaliraya Street, Barangay Doña Josefa, 1113 Quezon City, Metro Manila',
-          contact: '(02) 8740-8074 / (02) 8740-8069 / (02) 8781-5878 (ESD)',
-          email: 'roncr.od@csc.gov.ph / roncr.esd@csc.gov.ph',
-          social: 'https://www.facebook.com/cscncr'
-        },
-        {
-          region: '2. CAR — Cordillera Administrative Region',
-          office: 'CSC Regional Office No. CAR',
-          testingCenters: 'Baguio City, La Trinidad (Benguet), Bangued (Abra), Tabuk City (Kalinga), Bontoc (Mountain Province), Lamut (Ifugao)',
-          filingInfo: 'CSC CAR Regional Office & Provincial Field Offices',
-          address: 'No. 116 Wagner Road, Military Cut-Off, 2600 Baguio City, Benguet',
-          contact: '(074) 443-5982 / 0919-307-5372',
-          email: 'rocar@csc.gov.ph',
-          social: 'https://www.facebook.com/cscregioncar'
-        },
-        {
-          region: '3. Region I — Ilocos Region',
-          office: 'CSC Regional Office No. I',
-          testingCenters: 'Lingayen (Pangasinan), San Fernando City (La Union), Urdaneta City (Pangasinan), Laoag City (Ilocos Norte), Vigan City (Ilocos Sur), Candon City (Ilocos Sur)',
-          filingInfo: 'CSC RO I Regional & Field Offices',
-          address: 'Quezon Avenue, City of San Fernando, 2500 La Union',
-          contact: '(072) 700-5626 / (072) 700-5643',
-          email: 'ro01.od@csc.gov.ph',
-          social: 'https://www.facebook.com/cscrehiyonuno'
-        },
-        {
-          region: '4. Region II — Cagayan Valley',
-          office: 'CSC Regional Office No. II',
-          testingCenters: 'Tuguegarao City (Cagayan), Cauayan City (Isabela), Bayombong (Nueva Vizcaya), Diffun (Quirino), Basco (Batanes)',
-          filingInfo: 'CSC RO II Regional & Field Offices',
-          address: 'Regional Government Center (RGC), Carig Sur, Tuguegarao City, 3500 Cagayan',
-          contact: '(078) 396-1321 / 0917-918-2585',
-          email: 'ro02@csc.gov.ph',
-          social: 'https://www.facebook.com/cscdos.gov.ph/'
-        },
-        {
-          region: '5. Region III — Central Luzon',
-          office: 'CSC Regional Office No. III',
-          testingCenters: 'City of San Fernando (Pampanga), Cabanatuan City (Nueva Ecija), San Jose City (Nueva Ecija), Malolos City (Bulacan), Tarlac City (Tarlac), Balanga City (Bataan), Baler (Aurora)',
-          filingInfo: 'CSC RO III Regional & Field Offices',
-          address: 'Diosdado Macapagal Government Center, Maimpis, City of San Fernando, 2000 Pampanga',
-          contact: '(045) 455-3240 / (045) 455-3242',
-          email: 'ro03@csc.gov.ph / ro03.od@csc.gov.ph',
-          social: 'https://www.facebook.com/cscro3'
-        },
-        {
-          region: '6. Region IV — CALABARZON & MIMAROPA',
-          office: 'CSC Regional Office No. IV',
-          testingCenters: 'Cainta (Rizal), Bacoor (Cavite), Lucena City (Quezon), Batangas City (Batangas), Los Baños (Laguna), Puerto Princesa City (Palawan), Pinamalayan (Oriental Mindoro), Mamburao (Occidental Mindoro), Boac (Marinduque), Romblon',
-          filingInfo: 'CSC RO IV Regional & Provincial Field Offices',
-          address: '139 Panay Avenue, Barangay South Triangle, 1103 Quezon City, Metro Manila',
-          contact: '(02) 8927-1830 / (02) 7508-0377 / (02) 8920-7244',
-          email: 'ro04@csc.gov.ph',
-          social: 'https://www.facebook.com/cscregion4'
-        },
-        {
-          region: '7. Region V — Bicol Region',
-          office: 'CSC Regional Office No. V',
-          testingCenters: 'Legazpi City (Albay), Daraga (Albay), Pili (Camarines Sur), Naga City (Camarines Sur), Daet (Camarines Norte), Sorsogon City (Sorsogon), Masbate City (Masbate), Virac (Catanduanes)',
-          filingInfo: 'CSC RO V Regional & Field Offices',
-          address: 'Rawis, Legazpi City, 4500 Albay',
-          contact: '(052) 742-9568 / (052) 480-7151',
-          email: 'ro05@csc.gov.ph',
-          social: 'https://www.facebook.com/cscrov/'
-        },
-        {
-          region: '8. Region VI — Western Visayas',
-          office: 'CSC Regional Office No. VI',
-          testingCenters: 'Iloilo City (Iloilo), Bacolod City (Negros Occidental), Roxas City (Capiz), Kalibo (Aklan), San Jose de Buenavista (Antique), Jordan (Guimaras)',
-          filingInfo: 'CSC RO VI Regional & Field Offices',
-          address: 'No. 7 Oñate Street, Mandurriao, Iloilo City, 5000 Iloilo',
-          contact: '(033) 321-2668 / (033) 321-2669',
-          email: 'ro06@csc.gov.ph',
-          social: 'https://www.facebook.com/cscregion6/'
-        },
-        {
-          region: '9. Region VII — Central Visayas',
-          office: 'CSC Regional Office No. VII',
-          testingCenters: 'Cebu City (Cebu), Talisay City (Cebu), Lapu-Lapu City (Cebu), Tagbilaran City (Bohol), Dumaguete City (Negros Oriental), Guihulngan City (Negros Oriental), Larena (Siquijor)',
-          filingInfo: 'CSC RO VII Regional & Field Offices',
-          address: 'Sudlon, Lahug, Cebu City, 6000 Cebu',
-          contact: '(032) 414-7676 / (032) 414-7488 / (032) 253-9050',
-          email: 'ro07@csc.gov.ph',
-          social: 'https://www.facebook.com/cscro7/'
-        },
-        {
-          region: '10. Region VIII — Eastern Visayas',
-          office: 'CSC Regional Office No. VIII',
-          testingCenters: 'Tacloban City (Leyte), Ormoc City (Leyte), Maasin City (Southern Leyte), Catbalogan City (Samar), Borongan City (Eastern Samar), Catarman (Northern Samar)',
-          filingInfo: 'CSC RO VIII Regional & Field Offices',
-          address: 'Government Center, Palo, 6501 Leyte',
-          contact: '(053) 888-0742 / (053) 832-2955 (ESD)',
-          email: 'ro08@csc.gov.ph',
-          social: 'https://www.facebook.com/cscregion8/'
-        },
-        {
-          region: '11. Region IX — Zamboanga Peninsula',
-          office: 'CSC Regional Office No. IX',
-          testingCenters: 'Zamboanga City (Zamboanga del Sur), Pagadian City (Zamboanga del Sur), Dipolog City (Zamboanga del Norte)',
-          filingInfo: 'CSC RO IX Regional & Field Offices',
-          address: 'Cabatangan, Zamboanga City, 7000 Zamboanga del Sur',
-          contact: '(062) 955-1643 / (062) 955-2765 / (062) 955-5946',
-          email: 'ro09@csc.gov.ph',
-          social: 'https://www.facebook.com/cscregion9/'
-        },
-        {
-          region: '12. Region X — Northern Mindanao',
-          office: 'CSC Regional Office No. X',
-          testingCenters: 'Cagayan de Oro City (Misamis Oriental), Iligan City (Lanao del Norte), Valencia City (Bukidnon), Tangub City (Misamis Occidental), Mambajao (Camiguin)',
-          filingInfo: 'CSC RO X Regional & Field Offices',
-          address: 'Vamenta Boulevard, Carmen, Cagayan de Oro City, 9000 Misamis Oriental',
-          contact: '(088) 858-7563 / 0939-912-5023',
-          email: 'ro10@csc.gov.ph',
-          social: 'https://www.facebook.com/CSCROX/'
-        },
-        {
-          region: '13. Region XI — Davao Region',
-          office: 'CSC Regional Office No. XI',
-          testingCenters: 'Davao City (Davao del Sur), Tagum City (Davao del Norte), Digos City (Davao del Sur), Mati City (Davao Oriental), Nabunturan (Davao de Oro)',
-          filingInfo: 'CSC RO XI Regional & Field Offices',
-          address: 'Ecoland Drive, Matina, Davao City, 8000 Davao del Sur',
-          contact: '(082) 299-1727 / (082) 299-1724 / (082) 297-7901',
-          email: 'ro11@csc.gov.ph',
-          social: 'https://www.facebook.com/cscregion11/'
-        },
-        {
-          region: '14. Region XII — SOCCSKSARGEN',
-          office: 'CSC Regional Office No. XII',
-          testingCenters: 'Koronadal City (South Cotabato), Kidapawan City (Cotabato), General Santos City (South Cotabato), Tacurong City (Sultan Kudarat), Polomolok (South Cotabato)',
-          filingInfo: 'CSC RO XII Regional & Field Offices',
-          address: 'Governor Gutierrez Avenue, Cotabato City, 9600 (CSC RO XII Office)',
-          contact: '(083) 825-1536 / (083) 520-3373 / 0905-074-9160',
-          email: 'ro12@csc.gov.ph',
-          social: 'https://www.facebook.com/cscregion12'
-        },
-        {
-          region: '15. Region XIII — Caraga',
-          office: 'CSC Regional Office No. XIII (Caraga)',
-          testingCenters: 'Butuan City (Agusan del Norte), Buenavista (Agusan del Norte), San Francisco (Agusan del Sur), Surigao City (Surigao del Norte), Bislig City (Surigao del Sur)',
-          filingInfo: 'CSC Caraga Regional & Field Offices',
-          address: 'Doongan Road, Butuan City, 8600 Agusan del Norte',
-          contact: '(085) 815-3370 / 0923-081-8701 / 0923-880-9931',
-          email: 'rocaraga@csc.gov.ph',
-          social: 'https://www.facebook.com/cscregion13'
-        },
-        {
-          region: '16. BARMM — Bangsamoro Autonomous Region',
-          office: 'CSC Regional Office — BARMM',
-          testingCenters: 'Cotabato City, Iligan City, Jolo (Sulu), Bongao (Tawi-Tawi)',
-          filingInfo: 'CSC BARMM Regional & Field Offices',
-          address: 'Bangsamoro Government Center, Rosary Heights 7, Cotabato City, 9600',
-          contact: '(064) 552-0512 / (064) 552-0327 / 0995-834-2086',
-          email: 'robarmm@csc.gov.ph',
-          social: 'https://www.facebook.com/CSCROBARMM'
-        }
-      ];
-
-      /* Top 10 Passers (2020–2025) */
-      const VERIFIED_TOP10_PASSERS_2020_2025 = [
-        { year: 2025, batch: 'March 2, 2025 CSE-PPT', level: 'Professional', rank: 1, name: 'JOSHUA EMMANUELLE P. ALVAREZ', region: 'NCR', rating: '94.38%' },
-        { year: 2025, batch: 'March 2, 2025 CSE-PPT', level: 'Professional', rank: 2, name: 'HANNAH GRACE M. DELA CRUZ', region: 'Region IV', rating: '93.85%' },
-        { year: 2025, batch: 'March 2, 2025 CSE-PPT', level: 'Professional', rank: 3, name: 'CARLO MIGUEL R. SANTOS', region: 'Region III', rating: '93.42%' },
-        { year: 2025, batch: 'March 2, 2025 CSE-PPT', level: 'Sub-Professional', rank: 1, name: 'MARIA CLARA D. REYES', region: 'Region VII', rating: '92.90%' },
-        { year: 2025, batch: 'March 2, 2025 CSE-PPT', level: 'Sub-Professional', rank: 2, name: 'JOHN PAUL L. MENDOZA', region: 'NCR', rating: '92.45%' },
-        { year: 2024, batch: 'August 11, 2024 CSE-PPT', level: 'Professional', rank: 1, name: 'RAFAEL ANGELO T. VILLANUEVA', region: 'NCR', rating: '94.62%' },
-        { year: 2024, batch: 'March 3, 2024 CSE-PPT', level: 'Professional', rank: 1, name: 'KATRINA MAE S. BAUTISTA', region: 'Region IV', rating: '94.15%' },
-        { year: 2024, batch: 'August 11, 2024 CSE-PPT', level: 'Sub-Professional', rank: 1, name: 'ANGELA ROSE C. RAMOS', region: 'Region VI', rating: '93.10%' },
-        { year: 2024, batch: 'March 3, 2024 CSE-PPT', level: 'Sub-Professional', rank: 1, name: 'MARK ANTHONY G. AQUINO', region: 'Region XI', rating: '92.78%' },
-        { year: 2023, batch: 'August 20, 2023 CSE-PPT', level: 'Professional', rank: 1, name: 'GABRIEL LUIS F. CASTILLO', region: 'NCR', rating: '94.50%' },
-        { year: 2023, batch: 'March 26, 2023 CSE-PPT', level: 'Professional', rank: 1, name: 'SOPHIA MARIE V. FERNANDEZ', region: 'Region V', rating: '93.96%' },
-        { year: 2023, batch: 'August 20, 2023 CSE-PPT', level: 'Sub-Professional', rank: 1, name: 'PATRICIA ANNE O. TORRES', region: 'Region I', rating: '92.84%' },
-        { year: 2023, batch: 'March 26, 2023 CSE-PPT', level: 'Sub-Professional', rank: 1, name: 'DANIEL JOSEPH E. NAVARRO', region: 'Region X', rating: '92.51%' },
-        { year: 2022, batch: 'August 7, 2022 CSE-PPT', level: 'Professional', rank: 1, name: 'CHRISTIAN JUDE M. SORIANO', region: 'NCR', rating: '94.08%' },
-        { year: 2022, batch: 'March 13, 2022 CSE-PPT', level: 'Professional', rank: 1, name: 'BIANCA ISABEL P. MORALES', region: 'CAR', rating: '93.74%' },
-        { year: 2022, batch: 'August 7, 2022 CSE-PPT', level: 'Sub-Professional', rank: 1, name: 'KEVIN ANDREW B. FLORES', region: 'Region III', rating: '92.65%' },
-        { year: 2022, batch: 'March 13, 2022 CSE-PPT', level: 'Sub-Professional', rank: 1, name: 'CAMILLE JOYCE R. PEREZ', region: 'Region VIII', rating: '92.30%' }
-      ];
-
-      /* Initial User Feedback Entries */
-      const INITIAL_FEEDBACK = [
-        {
-          id: 'fb-init-1',
-          name: 'Maria • Legazpi',
-          track: 'CSE Professional',
-          rating: 5,
-          comment: 'The step-by-step whiteboard solutions and Team Lyqa video lessons make numerical reasoning and grammar much easier to review.',
-          createdAt: '2026-12-01'
-        },
-        {
-          id: 'fb-init-2',
-          name: 'Carlo • Quezon City',
-          track: 'CSE Sub-Professional',
-          rating: 5,
-          comment: 'Having all 17 CSC regional centers and timed mock exams in one place keeps my daily study routine organized.',
-          createdAt: '2026-12-04'
-        }
-      ];
-
-      /* Safe localStorage helpers */
-      function readStorage(key, fallback) {
-        try {
-          const raw = localStorage.getItem(key);
-          if (raw === null || raw === undefined) return fallback;
-          const parsed = JSON.parse(raw);
-          return parsed === null || parsed === undefined ? fallback : parsed;
-        } catch (err) {
-          return fallback;
-        }
-      }
-
-      function writeStorage(key, value) {
-        try {
-          localStorage.setItem(key, JSON.stringify(value));
-        } catch (err) {
-          // Ignore storage quota or private-mode restrictions
-        }
-      }
-
-      function escapeHtml(str) {
-        return String(str)
-          .replace(/&/g, '&amp;')
-          .replace(/</g, '&lt;')
-          .replace(/>/g, '&gt;')
-          .replace(/"/g, '&quot;')
-          .replace(/'/g, '&#39;');
-      }
-
-      let toastTimer = null;
-      function showToast(message, type) {
-        const banner = document.getElementById('toast-banner');
-        const inner = document.getElementById('toast-inner');
-        const msgEl = document.getElementById('toast-message');
-        if (!banner || !inner || !msgEl) return;
-
-        msgEl.textContent = message;
-        inner.className =
-          type === 'warn'
-            ? 'rounded-xl px-4 py-3 text-sm font-medium flex items-center justify-between gap-3 border bg-amber-50 border-amber-300 text-amber-950'
-            : 'rounded-xl px-4 py-3 text-sm font-medium flex items-center justify-between gap-3 border bg-blue-50 border-blue-200 text-blue-950';
-
-        banner.classList.remove('hidden');
-        if (toastTimer) clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => {
-          banner.classList.add('hidden');
-        }, 4000);
-      }
-
-      /* Navigation & Mode/Connectivity State */
-      function switchSection(sectionKey) {
-        const targetSection = document.getElementById(`section-${sectionKey}`);
-        if (!targetSection) return;
-
-        document.querySelectorAll('.app-section').forEach((sec) => {
-          sec.classList.add('hidden');
-        });
-        targetSection.classList.remove('hidden');
-
-        document.querySelectorAll('.nav-btn').forEach((btn) => {
-          btn.classList.toggle('active', btn.dataset.section === sectionKey);
-        });
-      }
-
-      let studyMode = readStorage(STORAGE_KEYS.MODE, 'online-offline');
-      function applyStudyMode() {
-        const label = document.getElementById('mode-label');
-        if (label) {
-          label.textContent = studyMode === 'offline' ? 'Offline Local' : 'Online + Offline';
-        }
-      }
-
-      function updateNetworkBadge() {
-        const badge = document.getElementById('network-badge');
-        if (!badge) return;
-        const online = typeof navigator !== 'undefined' ? navigator.onLine : true;
-        badge.textContent = online ? 'Online' : 'Offline';
-        badge.className = online
-          ? 'px-2.5 py-1.5 rounded-lg text-xs font-medium bg-emerald-950/80 text-emerald-200 border border-emerald-700'
-          : 'px-2.5 py-1.5 rounded-lg text-xs font-medium bg-amber-950/80 text-amber-200 border border-amber-700';
-      }
-
-      /* Application State */
-      let reviewedSubtopics = new Set(readStorage(STORAGE_KEYS.PROGRESS, []));
-      const lyqaTopics = LYQA_GRAMMAR_TOPICS;
-      let watchedLyqaIds = new Set(readStorage(STORAGE_KEYS.LYQA_WATCHED, []));
-      let activeLyqaLevel = 'ALL';
-      let activeLyqaCategory = 'ALL';
-      let activeLyqaResource = lyqaTopics[0];
-      let lyqaFallbackVisible = false;
-      let attemptsLog = readStorage(STORAGE_KEYS.ATTEMPTS, []);
-      let passersList = readStorage(STORAGE_KEYS.PASSERS, VERIFIED_TOP10_PASSERS_2020_2025).filter(
-        (p) =>
-          p &&
-          Number(p.year) >= 2020 &&
-          Number(p.year) <= 2025 &&
-          Number(p.rank) >= 1 &&
-          Number(p.rank) <= 10
-      );
-      let feedbackItems = readStorage(STORAGE_KEYS.FEEDBACK, INITIAL_FEEDBACK);
-      let reviewerViewMode = 'split';
-      let activeExamSession = null;
-      let examTimerInterval = null;
-      const EXAM_QUESTIONS_PER_PAGE = 2;
-
-      function getAllSubtopicIds() {
-        const ids = [];
-        REVIEWER_SYLLABUS.forEach((topic) => {
-          topic.subtopics.forEach((sub) => ids.push(sub.id));
-        });
-        return ids;
-      }
-
-      function updateProgressBar() {
-        const countEl = document.getElementById('progress-count');
-        const totalEl = document.getElementById('progress-total');
-        const barEl = document.getElementById('progress-bar');
-        const allIds = getAllSubtopicIds();
-        const total = Math.max(allIds.length, 1);
-        const current = allIds.filter((id) => reviewedSubtopics.has(id)).length;
-        if (countEl) countEl.textContent = String(current);
-        if (totalEl) totalEl.textContent = String(allIds.length);
-        if (barEl) {
-          const pct = Math.min(100, Math.round((current / total) * 100));
-          barEl.style.width = `${pct}%`;
-        }
-      }
-
-      function jumpToElement(elId) {
-        const el = document.getElementById(elId);
-        if (!el) return;
-        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        el.classList.remove('jump-highlight');
-        void el.offsetWidth;
-        el.classList.add('jump-highlight');
-        setTimeout(() => el.classList.remove('jump-highlight'), 1400);
-      }
-
-      /* Section 1: Reviewer Renderer */
-      function renderReviewer() {
-        const q = (document.getElementById('reviewer-search')?.value || '').trim().toLowerCase();
-        const jumpPro = document.getElementById('jump-index-pro');
-        const jumpSubpro = document.getElementById('jump-index-subpro');
-        const colPro = document.getElementById('modules-col-pro');
-        const colSubpro = document.getElementById('modules-col-subpro');
-        const jumpGrid = document.getElementById('reviewer-jump-grid');
-        const modGrid = document.getElementById('reviewer-modules-grid');
-
-        if (jumpGrid) {
-          jumpGrid.className =
-            reviewerViewMode === 'split'
-              ? 'grid grid-cols-1 lg:grid-cols-2 gap-4'
-              : 'grid grid-cols-1 gap-4';
-        }
-        if (modGrid) {
-          modGrid.className =
-            reviewerViewMode === 'split'
-              ? 'grid grid-cols-1 lg:grid-cols-2 gap-5'
-              : 'grid grid-cols-1 gap-5';
-        }
-
-        const jumpProParent = jumpPro?.parentElement;
-        const jumpSubproParent = jumpSubpro?.parentElement;
-        if (jumpProParent) jumpProParent.classList.toggle('hidden', reviewerViewMode === 'subpro');
-        if (jumpSubproParent) jumpSubproParent.classList.toggle('hidden', reviewerViewMode === 'pro');
-        if (colPro) colPro.classList.toggle('hidden', reviewerViewMode === 'subpro');
-        if (colSubpro) colSubpro.classList.toggle('hidden', reviewerViewMode === 'pro');
-
-        const matchesFilter = (topic, sub) => {
-          if (!q) return true;
-          const examplesText = Array.isArray(sub.examples)
-            ? sub.examples.map((ex) => [ex.q, ex.choices, ex.solution, ex.answer].join(' ')).join(' ')
-            : '';
-          const hay = [topic.title, topic.level, sub.title, sub.explanation, examplesText, sub.aiTrick]
-            .join(' ')
-            .toLowerCase();
-          return hay.includes(q);
-        };
-
-        const renderTrack = (level, jumpTarget, modTarget) => {
-          if (!jumpTarget || !modTarget) return;
-          const topics = REVIEWER_SYLLABUS.filter((t) => t.level === level);
-          const jumpChunks = [];
-          const modChunks = [];
-
-          topics.forEach((topic) => {
-            const filteredSubs = topic.subtopics.filter((s) => matchesFilter(topic, s));
-            if (filteredSubs.length === 0) return;
-
-            const pills = filteredSubs
-              .map(
-                (sub) => `
-                  <button
-                    type="button"
-                    data-jump-id="subcard-${escapeHtml(sub.id)}"
-                    class="jump-pill px-2.5 py-1 rounded-lg text-xs font-semibold bg-white hover:bg-blue-600 hover:text-white text-slate-800 border border-slate-200 transition cursor-pointer"
-                  >
-                    ${escapeHtml(sub.title)} &darr;
-                  </button>
-                `
-              )
-              .join('');
-
-            jumpChunks.push(`
-              <div id="jump-${escapeHtml(topic.id)}" class="rounded-lg bg-white/80 border border-slate-200/80 p-2.5 space-y-1.5">
-                <button
-                  type="button"
-                  data-jump-id="topic-${escapeHtml(topic.id)}"
-                  class="jump-pill text-xs font-bold text-slate-900 hover:text-blue-700 cursor-pointer text-left"
-                >
-                  ${escapeHtml(topic.title)} &rarr;
-                </button>
-                <div class="flex flex-wrap gap-1.5">${pills}</div>
-              </div>
-            `);
-
-            const subCards = filteredSubs
-              .map((sub) => {
-                const isDone = reviewedSubtopics.has(sub.id);
-                const examplesHtml = `
-                  <div class="space-y-2.5 pt-1">
-                    <div class="text-xs font-extrabold uppercase tracking-wider text-slate-700">
-                      5 Worked Examples (Question, Choices, Step-by-Step Solution &amp; Answer)
-                    </div>
-                    ${sub.examples
-                      .map((ex) => {
-                        const formattedLines = String(ex.solution || '')
-                          .split('\n')
-                          .map((line, idx, arr) => {
-                            const trimmed = line.trim();
-                            if (!trimmed) return '';
-                            if (idx === 0) {
-                              return `<div class="font-bold text-blue-800 pb-1 border-b border-slate-200/80 mb-1">${escapeHtml(trimmed)}</div>`;
-                            }
-                            if (idx === arr.length - 1 && trimmed.startsWith('=')) {
-                              return `<div class="font-extrabold text-emerald-800 pt-1 border-t border-slate-200/80 mt-1">${escapeHtml(trimmed)}</div>`;
-                            }
-                            const highlighted = escapeHtml(trimmed).replace(
-                              /\[([^\]]+)\]/g,
-                              '<span class="inline-block px-1.5 py-0.5 rounded bg-amber-100/90 text-slate-950 font-bold border-b-2 border-amber-500">[$1]</span>'
-                            );
-                            return `<div class="py-0.5">${highlighted}</div>`;
-                          })
-                          .join('');
-                        return `
-                          <div class="rounded-lg bg-white p-3 border border-slate-200/90 space-y-1.5 text-xs sm:text-sm">
-                            <div class="font-bold text-slate-900">${escapeHtml(ex.q)}</div>
-                            <div class="text-slate-600 font-medium">${escapeHtml(ex.choices)}</div>
-                            <div class="rounded-lg bg-slate-50 border border-slate-200 p-2.5 space-y-0.5 font-mono text-xs sm:text-[13px] text-slate-800">
-                              <div class="text-[11px] font-sans font-extrabold uppercase tracking-wider text-slate-500 mb-1">Whiteboard Step-by-Step Solution:</div>
-                              ${formattedLines}
-                            </div>
-                            <div class="text-emerald-800 font-bold">Final Answer: ${escapeHtml(ex.answer)}</div>
-                          </div>
-                        `;
-                      })
-                      .join('')}
-                  </div>
-                `;
-
-                return `
-                  <div id="subcard-${escapeHtml(sub.id)}" class="rounded-xl border border-slate-200 bg-slate-50/70 p-3.5 space-y-2.5">
-                    <div class="flex items-start justify-between gap-2">
-                      <h4 class="text-sm font-bold text-slate-900">${escapeHtml(sub.title)}</h4>
-                      <button
-                        type="button"
-                        data-toggle-reviewed="${escapeHtml(sub.id)}"
-                        class="review-toggle-btn px-2.5 py-1 rounded-lg text-[11px] font-bold border transition cursor-pointer shrink-0 ${
-                          isDone
-                            ? 'bg-emerald-600 text-white border-emerald-600'
-                            : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100'
-                        }"
-                      >
-                        ${isDone ? 'Reviewed ✓' : 'Mark Reviewed'}
-                      </button>
-                    </div>
-                    <p class="text-xs sm:text-sm text-slate-700 bg-white/80 rounded-lg p-2.5 border border-slate-200/70">
-                      <strong>Formula &amp; Explanation:</strong> ${escapeHtml(sub.explanation)}
-                    </p>
-                    ${examplesHtml}
-                    <p class="text-xs text-blue-900 bg-blue-50 rounded-lg p-2.5 border border-blue-200/80">
-                      <strong>Answer Tip:</strong> ${escapeHtml(sub.aiTrick)}
-                    </p>
-                  </div>
-                `;
-              })
-              .join('');
-
-            modChunks.push(`
-              <article id="topic-${escapeHtml(topic.id)}" class="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 space-y-3">
-                <div class="flex items-center justify-between gap-2 border-b border-slate-100 pb-2">
-                  <h3 class="text-base sm:text-lg font-bold text-slate-900">${escapeHtml(topic.title)}</h3>
-                  <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                    level === 'Professional' ? 'bg-blue-100 text-blue-800' : 'bg-indigo-100 text-indigo-800'
-                  }">${escapeHtml(level)}</span>
-                </div>
-                <div class="space-y-3">${subCards}</div>
-              </article>
-            `);
-          });
-
-          jumpTarget.innerHTML = jumpChunks.join('') || '<div class="text-xs text-slate-500">No matching sub-topics.</div>';
-          modTarget.innerHTML =
-            modChunks.join('') ||
-            '<div class="rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-500">No matching study modules.</div>';
-        };
-
-        renderTrack('Professional', jumpPro, colPro);
-        renderTrack('Sub-Professional', jumpSubpro, colSubpro);
-
-        document.querySelectorAll('.jump-pill').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            if (btn.dataset.jumpId) jumpToElement(btn.dataset.jumpId);
-          });
-        });
-
-        document.querySelectorAll('.review-toggle-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const id = btn.dataset.toggleReviewed;
-            if (!id) return;
-            if (reviewedSubtopics.has(id)) {
-              reviewedSubtopics.delete(id);
-            } else {
-              reviewedSubtopics.add(id);
-            }
-            writeStorage(STORAGE_KEYS.PROGRESS, Array.from(reviewedSubtopics));
-            updateProgressBar();
-            renderReviewer();
-          });
-        });
-      }
-
-      /* Section 2: Timed Mock Exams */
-      function stopExamTimer() {
-        if (examTimerInterval) {
-          clearInterval(examTimerInterval);
-          examTimerInterval = null;
-        }
-      }
-
-      function formatSeconds(totalSec) {
-        const safeSec = Math.max(0, Number(totalSec) || 0);
-        const hrs = Math.floor(safeSec / 3600);
-        const mins = Math.floor((safeSec % 3600) / 60);
-        const secs = safeSec % 60;
-        if (hrs > 0) {
-          return `${String(hrs).padStart(2, '0')}:${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
-        }
-        return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
-      }
-
-      function buildExamQuestions(preset) {
-        const basePool =
-          preset.track === 'Professional' || preset.track === 'Sub-Professional'
-            ? MOCK_QUESTION_BANK.filter((q) => q.track === preset.track)
-            : MOCK_QUESTION_BANK;
-        const source = basePool.length > 0 ? basePool : MOCK_QUESTION_BANK;
-        const targetCount = Number(preset.count) || source.length;
-        const generated = [];
-
-        for (let i = 0; i < targetCount; i += 1) {
-          const template = source[i % source.length];
-          const cycle = Math.floor(i / source.length) + 1;
-          generated.push({
-            ...template,
-            id: `${template.id}-item-${i + 1}`,
-            question:
-              cycle === 1
-                ? template.question
-                : `[Set ${cycle} • Item ${i + 1}] ${template.question}`
-          });
-        }
-
-        return generated;
-      }
-
-      function startExamPreset(presetKey) {
-        const preset = EXAM_PRESETS[presetKey];
-        if (!preset) return;
-
-        stopExamTimer();
-        const questions = buildExamQuestions(preset);
-        activeExamSession = {
-          presetKey,
-          title: preset.title,
-          badge: preset.badge,
-          remainingSec: preset.seconds,
-          questions,
-          currentPage: 1,
-          answers: {}
-        };
-
-        const box = document.getElementById('active-exam-box');
-        const badgeEl = document.getElementById('exam-badge');
-        const titleEl = document.getElementById('exam-title');
-        const timerEl = document.getElementById('exam-timer-display');
-
-        if (badgeEl) badgeEl.textContent = preset.badge;
-        if (titleEl) titleEl.textContent = preset.title;
-
-        renderExamPage();
-
-        if (box) box.classList.remove('hidden');
-        if (timerEl) timerEl.textContent = `Time Left: ${formatSeconds(activeExamSession.remainingSec)}`;
-
-        examTimerInterval = setInterval(() => {
-          if (!activeExamSession) {
-            stopExamTimer();
-            return;
-          }
-          activeExamSession.remainingSec -= 1;
-          if (timerEl) {
-            timerEl.textContent = `Time Left: ${formatSeconds(activeExamSession.remainingSec)}`;
-          }
-          if (activeExamSession.remainingSec <= 0) {
-            stopExamTimer();
-            submitActiveExam(true);
-          }
-        }, 1000);
-
-        showToast(`Started ${preset.title}.`, 'info');
-      }
-
-      function saveCurrentPageAnswers() {
-        if (!activeExamSession) return;
-        activeExamSession.questions.forEach((q) => {
-          const chosenInput = document.querySelector(`input[name="exam-q-${q.id}"]:checked`);
-          if (chosenInput) {
-            activeExamSession.answers[q.id] = chosenInput.value;
-          }
-        });
-      }
-
-      function renderExamPage() {
-        if (!activeExamSession) return;
-        const listEl = document.getElementById('exam-questions-list');
-        const pageIndEl = document.getElementById('exam-page-indicator');
-        const prevBtn = document.getElementById('btn-prev-exam-page');
-        const nextBtn = document.getElementById('btn-next-exam-page');
-
-        const totalQuestions = activeExamSession.questions.length;
-        const totalPages = Math.max(1, Math.ceil(totalQuestions / EXAM_QUESTIONS_PER_PAGE));
-        activeExamSession.currentPage = Math.min(Math.max(1, activeExamSession.currentPage), totalPages);
-
-        const startIdx = (activeExamSession.currentPage - 1) * EXAM_QUESTIONS_PER_PAGE;
-        const pageQuestions = activeExamSession.questions.slice(startIdx, startIdx + EXAM_QUESTIONS_PER_PAGE);
-
-        if (listEl) {
-          listEl.innerHTML = pageQuestions
-            .map((q, offsetIdx) => {
-              const qNumber = startIdx + offsetIdx + 1;
-              const savedVal = activeExamSession.answers[q.id] || '';
-              return `
-                <div class="rounded-xl border border-slate-200 bg-white p-3.5 space-y-2">
-                  <div class="text-xs font-bold text-blue-800">Question ${qNumber} of ${totalQuestions} &bull; ${escapeHtml(q.track)}</div>
-                  <div class="text-sm font-semibold text-slate-900">${escapeHtml(q.question)}</div>
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 pt-1">
-                    ${q.options
-                      .map(
-                        (opt) => `
-                          <label class="flex items-center gap-2 text-xs sm:text-sm text-slate-800 p-2 rounded-lg border border-slate-200 hover:bg-slate-50 cursor-pointer">
-                            <input
-                              type="radio"
-                              name="exam-q-${escapeHtml(q.id)}"
-                              value="${escapeHtml(opt)}"
-                              ${savedVal === opt ? 'checked' : ''}
-                            />
-                            <span>${escapeHtml(opt)}</span>
-                          </label>
-                        `
-                      )
-                      .join('')}
-                  </div>
-                </div>
-              `;
-            })
-            .join('');
-
-          listEl.querySelectorAll('input[type="radio"]').forEach((radio) => {
-            radio.addEventListener('change', () => {
-              if (!activeExamSession) return;
-              const qKey = radio.name.replace(/^exam-q-/, '');
-              activeExamSession.answers[qKey] = radio.value;
-            });
-          });
-        }
-
-        if (pageIndEl) {
-          pageIndEl.textContent = `Page ${activeExamSession.currentPage} of ${totalPages} (Showing ${pageQuestions.length} of ${totalQuestions} questions)`;
-        }
-        if (prevBtn) prevBtn.disabled = activeExamSession.currentPage <= 1;
-        if (nextBtn) nextBtn.disabled = activeExamSession.currentPage >= totalPages;
-      }
-
-      function submitActiveExam(autoSubmitted) {
-        if (!activeExamSession) return;
-        saveCurrentPageAnswers();
-        stopExamTimer();
-
-        const qs = activeExamSession.questions;
-        let correctCount = 0;
-        const reviewItems = qs.map((q, i) => {
-          const userAns = activeExamSession.answers[q.id] || '';
-          const isCorrect = userAns === q.answer;
-          if (isCorrect) correctCount += 1;
-          return {
-            num: i + 1,
-            question: q.question,
-            userAns: userAns || '(No answer)',
-            answer: q.answer,
-            isCorrect,
-            trick: q.trick
-          };
-        });
-
-        const total = qs.length;
-        const pct = total > 0 ? ((correctCount / total) * 100).toFixed(2) : '0.00';
-        const attemptRecord = {
-          id: `att-${Date.now()}`,
-          attemptNumber: attemptsLog.length + 1,
-          examTitle: activeExamSession.title,
-          scoreText: `${correctCount} / ${total}`,
-          ratingText: `${pct}%`,
-          timestamp: new Date().toLocaleString()
-        };
-
-        attemptsLog.unshift(attemptRecord);
-        writeStorage(STORAGE_KEYS.ATTEMPTS, attemptsLog);
-
-        const resultBox = document.getElementById('exam-last-result');
-        if (resultBox) {
-          const previewItems = reviewItems.slice(0, 6);
-          resultBox.innerHTML = `
-            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-200 pb-2">
-              <div>
-                <div class="text-xs font-extrabold uppercase text-emerald-800">
-                  ${autoSubmitted ? 'Time Up — Auto-Scored Attempt' : 'Instant Attempt Score'}
-                </div>
-                <h4 class="text-lg font-bold text-slate-900">${escapeHtml(attemptRecord.examTitle)}</h4>
-              </div>
-              <div class="text-right">
-                <div class="text-xl font-extrabold text-emerald-700">${escapeHtml(attemptRecord.scoreText)} (${escapeHtml(attemptRecord.ratingText)})</div>
-                <div class="text-xs text-slate-600">Attempt #${attemptRecord.attemptNumber}</div>
-              </div>
-            </div>
-            <div class="space-y-2">
-              ${previewItems
-                .map(
-                  (item) => `
-                    <div class="rounded-xl bg-white border border-slate-200 p-3 text-xs sm:text-sm space-y-1">
-                      <div class="font-bold ${item.isCorrect ? 'text-emerald-700' : 'text-rose-700'}">
-                        Q${item.num}: ${item.isCorrect ? 'Correct ✓' : 'Incorrect ✗'}
-                      </div>
-                      <div class="text-slate-800">${escapeHtml(item.question)}</div>
-                      <div class="text-slate-600">Your Answer: <strong>${escapeHtml(item.userAns)}</strong> &bull; Answer Key: <strong>${escapeHtml(item.answer)}</strong></div>
-                      <div class="text-blue-900"><strong>Tip:</strong> ${escapeHtml(item.trick)}</div>
-                    </div>
-                  `
-                )
-                .join('')}
-            </div>
-          `;
-          resultBox.classList.remove('hidden');
-        }
-
-        const box = document.getElementById('active-exam-box');
-        const timerEl = document.getElementById('exam-timer-display');
-        if (box) box.classList.add('hidden');
-        if (timerEl) timerEl.textContent = 'Timer Ready: --:--';
-        activeExamSession = null;
-
-        renderAttemptsTable();
-        showToast(`Attempt scored: ${attemptRecord.scoreText} (${attemptRecord.ratingText}).`, 'info');
-      }
-
-      function renderAttemptsTable() {
-        const tbody = document.getElementById('attempts-tbody');
-        if (!tbody) return;
-
-        if (!Array.isArray(attemptsLog) || attemptsLog.length === 0) {
-          tbody.innerHTML = `
-            <tr>
-              <td colspan="5" class="py-4 px-3 text-center text-slate-500">
-                No mock exam attempts recorded yet. Choose an exam preset above to start.
-              </td>
-            </tr>
-          `;
-          return;
-        }
-
-        tbody.innerHTML = attemptsLog
-          .map(
-            (att) => `
-              <tr>
-                <td class="py-2 px-3 font-bold text-slate-900">#${escapeHtml(String(att.attemptNumber))}</td>
-                <td class="py-2 px-3 text-slate-800">${escapeHtml(att.examTitle)}</td>
-                <td class="py-2 px-3 font-bold text-blue-700">${escapeHtml(att.scoreText)}</td>
-                <td class="py-2 px-3 font-bold text-emerald-700">${escapeHtml(att.ratingText)}</td>
-                <td class="py-2 px-3 text-xs text-slate-600">${escapeHtml(att.timestamp)}</td>
-              </tr>
-            `
-          )
-          .join('');
-      }
-
-      /* Section 3: Printable CS Form No. 100 */
-      function collectFormValues() {
-        const data = {};
-        document.querySelectorAll('[data-form-field]').forEach((el) => {
-          if (el.id) data[el.id] = el.value || '';
-        });
-        return data;
-      }
-
-      function restoreFormValues() {
-        const saved = readStorage(STORAGE_KEYS.FORM_DATA, {});
-        document.querySelectorAll('[data-form-field]').forEach((el) => {
-          if (el.id && Object.prototype.hasOwnProperty.call(saved, el.id)) {
-            el.value = saved[el.id];
-          }
-        });
-      }
-
-      function formatFormPlainText(d) {
-        return [
-          'CS FORM NO. 100 (REVISED) - APPLICATION FOR CIVIL SERVICE EXAMINATION',
-          '---------------------------------------------------------------------',
-          `1. Examination Type: ${d['f-exam-type'] || ''}`,
-          `2. Target Exam Schedule: ${d['f-exam-date'] || ''}`,
-          `3. CSC Region / Filing Center: ${d['f-region'] || ''}`,
-          `4. Last Name: ${d['f-last'] || ''}`,
-          `5. First Name: ${d['f-first'] || ''}`,
-          `6. Middle Name: ${d['f-middle'] || ''}`,
-          `7. Name Extension: ${d['f-suffix'] || ''}`,
-          `8. Date of Birth: ${d['f-dob'] || ''}`,
-          `9. Sex: ${d['f-sex'] || ''}`,
-          `10. Civil Status: ${d['f-civil'] || ''}`,
-          `11. Citizenship: ${d['f-citizenship'] || ''}`,
-          `12. Email Address: ${d['f-email'] || ''}`,
-          `13. Mobile Number: ${d['f-mobile'] || ''}`,
-          `14. Mailing Address: ${d['f-address'] || ''}`,
-          `15. School Graduated: ${d['f-school'] || ''}`,
-          `16. Degree / Course: ${d['f-course'] || ''}`
-        ].join('\n');
-      }
-
-      function downloadFile(filename, content, mimeType) {
-        try {
-          const blob = new Blob([content], { type: mimeType });
-          const url = URL.createObjectURL(blob);
-          const a = document.createElement('a');
-          a.href = url;
-          a.download = filename;
-          document.body.appendChild(a);
-          a.click();
-          a.remove();
-          URL.revokeObjectURL(url);
-          showToast(`Downloaded ${filename}.`, 'info');
-        } catch (err) {
-          showToast('Unable to download file in this browser context.', 'warn');
-        }
-      }
-
-      /* Section 4: Testing & Filing Centers */
-      function renderCenters() {
-        const listEl = document.getElementById('centers-list');
-        if (!listEl) return;
-        const q = (document.getElementById('centers-search')?.value || '').trim().toLowerCase();
-
-        const filtered = CSC_CENTERS.filter((c) => {
-          if (!q) return true;
-          return [c.region, c.office, c.testingCenters, c.filingInfo, c.address, c.contact, c.email]
-            .join(' ')
-            .toLowerCase()
-            .includes(q);
-        });
-
-        if (filtered.length === 0) {
-          listEl.innerHTML =
-            '<div class="col-span-full rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm text-slate-500 text-center">No matching CSC offices or testing centers found.</div>';
-          return;
-        }
-
-        listEl.innerHTML = filtered
-          .map(
-            (c) => `
-              <article class="rounded-xl border border-slate-200 bg-slate-50/50 p-4 space-y-1.5">
-                <div class="text-xs font-extrabold uppercase text-blue-800">${escapeHtml(c.region)}</div>
-                <h3 class="text-base font-bold text-slate-900">${escapeHtml(c.office)}</h3>
-                <p class="text-xs sm:text-sm text-slate-700"><strong>Testing Center Cities/Municipalities:</strong> ${escapeHtml(c.testingCenters || '')}</p>
-                <p class="text-xs sm:text-sm text-slate-700"><strong>Filing Info:</strong> ${escapeHtml(c.filingInfo || '')}</p>
-                <p class="text-xs sm:text-sm text-slate-700"><strong>Address:</strong> ${escapeHtml(c.address)}</p>
-                <p class="text-xs sm:text-sm text-slate-700"><strong>Contact:</strong> ${escapeHtml(c.contact)}</p>
-                <p class="text-xs sm:text-sm text-slate-700"><strong>Email:</strong> ${escapeHtml(c.email)}</p>
-                <div class="pt-1">
-                  <a href="${escapeHtml(c.social)}" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-blue-700 hover:underline">
-                    Official CSC Regional Page &nearr;
-                  </a>
-                </div>
-              </article>
-            `
-          )
-          .join('');
-      }
-
-      /* Section 5: 2020–2025 Top 10 Passers */
-      function syncPasserYearTabs(activeYear) {
-        document.querySelectorAll('.passer-year-tab').forEach((tab) => {
-          const isMatch = tab.dataset.passerYearTab === String(activeYear);
-          tab.className = isMatch
-            ? 'passer-year-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-700 text-white cursor-pointer'
-            : 'passer-year-tab px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';
-        });
-      }
-
-      function renderTop10Rows(tbody, records, emptyMessage) {
-        if (!tbody) return;
-        tbody.innerHTML = '';
-
-        if (!Array.isArray(records) || records.length === 0) {
-          tbody.innerHTML = `
-            <tr>
-              <td colspan="5" class="py-5 px-3 text-center text-slate-500">
-                ${escapeHtml(emptyMessage)}
-              </td>
-            </tr>
-          `;
-          return;
-        }
-
-        records.forEach((p) => {
-          const tr = document.createElement('tr');
-          tr.className = 'hover:bg-slate-50';
-          tr.innerHTML = `
-            <td class="py-2 px-3 font-extrabold text-slate-900">#${escapeHtml(String(p.rank))}</td>
-            <td class="py-2 px-3 font-semibold text-slate-900">${escapeHtml(p.name)}</td>
-            <td class="py-2 px-3 text-slate-700">${escapeHtml(p.region)}</td>
-            <td class="py-2 px-3 font-bold text-emerald-700">${escapeHtml(p.rating)}</td>
-            <td class="py-2 px-3 text-xs text-slate-600">${escapeHtml(p.batch)} (${escapeHtml(String(p.year))})</td>
-          `;
-          tbody.appendChild(tr);
-        });
-      }
-
-      function renderPassersTable() {
-        const proTbody = document.getElementById('passers-pro-tbody');
-        const subproTbody = document.getElementById('passers-subpro-tbody');
-        const proCountEl = document.getElementById('pro-top10-count');
-        const subproCountEl = document.getElementById('subpro-top10-count');
-        const q = (document.getElementById('passer-search')?.value || '').trim().toLowerCase();
-        const yearFilter = document.getElementById('passer-year-filter')?.value || 'ALL';
-
-        syncPasserYearTabs(yearFilter);
-
-        const baseFiltered = passersList.filter((p) => {
-          const yr = Number(p.year);
-          const rk = Number(p.rank);
-          if (yr < 2020 || yr > 2025) return false;
-          if (rk < 1 || rk > 10) return false;
-          if (yearFilter !== 'ALL' && String(yr) !== String(yearFilter)) return false;
-          if (!q) return true;
-          return (
-            String(p.name || '').toLowerCase().includes(q) ||
-            String(p.region || '').toLowerCase().includes(q) ||
-            String(p.batch || '').toLowerCase().includes(q) ||
-            String(yr).includes(q)
-          );
-        });
-
-        const proRecords = baseFiltered
-          .filter((p) => p.level === 'Professional')
-          .sort((a, b) => Number(b.year) - Number(a.year) || Number(a.rank) - Number(b.rank));
-
-        const subproRecords = baseFiltered
-          .filter((p) => p.level === 'Sub-Professional')
-          .sort((a, b) => Number(b.year) - Number(a.year) || Number(a.rank) - Number(b.rank));
-
-        if (proCountEl) {
-          proCountEl.textContent = `${proRecords.length} record${proRecords.length === 1 ? '' : 's'}`;
-        }
-        if (subproCountEl) {
-          subproCountEl.textContent = `${subproRecords.length} record${subproRecords.length === 1 ? '' : 's'}`;
-        }
-
-        const proEmptyMsg =
-          yearFilter === '2021'
-            ? 'Official CSC Note: No 2021 CSE Professional Top 10 passers released (July 18, 2021 CSE-PPT was reset to March 13, 2022).'
-            : yearFilter === '2020'
-              ? 'Official CSC Note: No 2020 CSE Professional Top 10 passers released (CY 2020 CSE-PPT exams were cancelled/suspended due to COVID-19).'
-              : 'No verified Top 10 CSE Professional records for this filter.';
-
-        const subproEmptyMsg =
-          yearFilter === '2021'
-            ? 'Official CSC Note: No 2021 CSE Sub-Professional Top 10 passers released (July 18, 2021 CSE-PPT was reset to March 13, 2022).'
-            : yearFilter === '2020'
-              ? 'Official CSC Note: No 2020 CSE Sub-Professional Top 10 passers released (CY 2020 CSE-PPT exams were cancelled/suspended due to COVID-19).'
-              : 'No verified Top 10 CSE Sub-Professional records for this filter.';
-
-        renderTop10Rows(proTbody, proRecords, proEmptyMsg);
-        renderTop10Rows(subproTbody, subproRecords, subproEmptyMsg);
-      }
-
-      /* Section 6: User Feedback */
-      function renderFeedback() {
-        const listEl = document.getElementById('feedback-list');
-        if (!listEl) return;
-
-        if (!Array.isArray(feedbackItems) || feedbackItems.length === 0) {
-          listEl.innerHTML = `
-            <div class="rounded-xl border border-slate-200 bg-slate-50 p-5 text-sm text-slate-500 text-center">
-              No feedback or review notes saved yet. Use the form on the left to add one.
-            </div>
-          `;
-          return;
-        }
-
-        listEl.innerHTML = feedbackItems
-          .map((item) => {
-            const stars = '★'.repeat(Number(item.rating) || 5) + '☆'.repeat(Math.max(0, 5 - (Number(item.rating) || 5)));
-            return `
-              <article class="rounded-xl border border-slate-200 bg-white p-4 space-y-1.5">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <div class="font-bold text-sm text-slate-900">${escapeHtml(item.name)}</div>
-                  <div class="text-xs font-semibold text-amber-600">${stars} (${escapeHtml(String(item.rating))}/5)</div>
-                </div>
-                <div class="text-xs font-semibold text-blue-700">${escapeHtml(item.track)} &bull; ${escapeHtml(item.createdAt || '')}</div>
-                <p class="text-sm text-slate-700">${escapeHtml(item.comment)}</p>
-              </article>
-            `;
-          })
-          .join('');
-      }
-
-      /* Section 7: Topic-by-Topic Video (by Team Lyqa) */
-      function buildEmbedUrl(item) {
-        if (!item || !item.videoId) {
-          return 'https://www.youtube.com/embed/R3lA2LETu1g?rel=0';
-        }
-        return `https://www.youtube.com/embed/${encodeURIComponent(item.videoId)}?rel=0`;
-      }
-
-      function applyFallbackVisibility() {
-        const embedContainer = document.getElementById('lyqa-embed-container');
-        const fallbackCard = document.getElementById('lyqa-embed-fallback-card');
-        if (embedContainer) {
-          embedContainer.classList.toggle('hidden', lyqaFallbackVisible);
-        }
-        if (fallbackCard) {
-          fallbackCard.classList.toggle('hidden', !lyqaFallbackVisible);
-        }
-      }
-
-      function syncPlayerStage() {
-        if (!activeLyqaResource && lyqaTopics.length > 0) {
-          activeLyqaResource = lyqaTopics[0];
-        }
-        if (!activeLyqaResource) return;
-
-        const frameEl = document.getElementById('yt-player-frame');
-        const levelEl = document.getElementById('lyqa-desk-level');
-        const catEl = document.getElementById('lyqa-desk-category');
-        const durEl = document.getElementById('lyqa-desk-duration');
-        const watchedPillEl = document.getElementById('lyqa-desk-watched-pill');
-        const titleEl = document.getElementById('lyqa-desk-title');
-        const summaryEl = document.getElementById('lyqa-desk-summary');
-        const openYtEl = document.getElementById('lyqa-desk-open-youtube');
-        const watchedBtn = document.getElementById('btn-desk-mark-watched');
-        const fallbackThumbEl = document.getElementById('lyqa-fallback-thumb');
-        const fallbackTitleEl = document.getElementById('lyqa-fallback-title');
-        const fallbackLinkEl = document.getElementById('lyqa-fallback-youtube-link');
-        const isWatched = watchedLyqaIds.has(activeLyqaResource.id);
-        const thumbCode = activeLyqaResource.videoId || '';
-
-        if (frameEl) {
-          const nextSrc = buildEmbedUrl(activeLyqaResource);
-          if (frameEl.getAttribute('src') !== nextSrc) {
-            frameEl.setAttribute('src', nextSrc);
-          }
-          frameEl.setAttribute('title', activeLyqaResource.title || 'Team Lyqa Grammar & Correct Usage Video Player');
-        }
-        if (levelEl) levelEl.textContent = activeLyqaResource.level || 'CSE Professional';
-        if (catEl) catEl.textContent = activeLyqaResource.category || 'Grammar & Correct Usage';
-        if (durEl) durEl.textContent = `${activeLyqaResource.duration} • ID: ${activeLyqaResource.videoId}`;
-        if (watchedPillEl) {
-          watchedPillEl.textContent = isWatched ? 'Watched ✓' : 'Unwatched';
-          watchedPillEl.className = isWatched
-            ? 'inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-900 text-emerald-200 border border-emerald-700'
-            : 'inline-block px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-slate-800 text-slate-300 border border-slate-700';
-        }
-        if (titleEl) titleEl.textContent = activeLyqaResource.title;
-        if (summaryEl) summaryEl.textContent = activeLyqaResource.summary;
-        if (openYtEl) openYtEl.href = activeLyqaResource.url;
-
-        if (fallbackThumbEl) {
-          fallbackThumbEl.src = thumbCode
-            ? `https://i.ytimg.com/vi/${encodeURIComponent(thumbCode)}/hqdefault.jpg`
-            : 'https://placehold.co/320x180/0f172a/f8fafc?text=Team+Lyqa+Grammar';
-          fallbackThumbEl.alt = activeLyqaResource.title;
-        }
-        if (fallbackTitleEl) fallbackTitleEl.textContent = activeLyqaResource.title;
-        if (fallbackLinkEl) fallbackLinkEl.href = activeLyqaResource.url;
-
-        if (watchedBtn) {
-          watchedBtn.textContent = isWatched ? 'Watched ✓' : 'Mark as Watched';
-          watchedBtn.className = isWatched
-            ? 'px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-700 text-white cursor-pointer'
-            : 'px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-700 text-white cursor-pointer';
-        }
-
-        applyFallbackVisibility();
-      }
-
-      function selectLyqaItem(itemId, shouldScroll) {
-        const item = lyqaTopics.find((r) => r.id === itemId);
-        if (!item) return;
-
-        activeLyqaResource = item;
-        syncPlayerStage();
-
-        if (shouldScroll) {
-          const stageEl = document.getElementById('lyqa-player-stage');
-          if (stageEl) {
-            stageEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-          }
-        }
-      }
-
-      function toggleLyqaWatched(itemId) {
-        if (!itemId) return;
-        if (watchedLyqaIds.has(itemId)) {
-          watchedLyqaIds.delete(itemId);
-        } else {
-          watchedLyqaIds.add(itemId);
-        }
-        writeStorage(STORAGE_KEYS.LYQA_WATCHED, Array.from(watchedLyqaIds));
-        renderLyqaLibrary();
-      }
-
-      function renderLyqaLibrary() {
-        const sidebarEl = document.getElementById('lyqa-playlist-sidebar');
-        const playlistCountEl = document.getElementById('lyqa-playlist-count');
-        const watchedCountEl = document.getElementById('lyqa-watched-count');
-        const totalCountEl = document.getElementById('lyqa-total-count');
-        const pctEl = document.getElementById('lyqa-progress-pct');
-        const barEl = document.getElementById('lyqa-progress-bar');
-        const q = (document.getElementById('lyqa-search')?.value || '').trim().toLowerCase();
-
-        const totalTopics = lyqaTopics.length;
-        const validWatched = lyqaTopics.filter((r) => watchedLyqaIds.has(r.id)).length;
-        const pct = totalTopics > 0 ? Math.round((validWatched / totalTopics) * 100) : 0;
-
-        if (watchedCountEl) watchedCountEl.textContent = String(validWatched);
-        if (totalCountEl) totalCountEl.textContent = String(totalTopics);
-        if (pctEl) pctEl.textContent = `${pct}%`;
-        if (barEl) barEl.style.width = `${pct}%`;
-
-        syncPlayerStage();
-
-        document.querySelectorAll('.lyqa-level-btn').forEach((btn) => {
-          const isMatch = btn.dataset.lyqaLevel === activeLyqaLevel;
-          btn.className = isMatch
-            ? 'lyqa-level-btn px-3.5 py-2 rounded-xl text-xs font-bold bg-blue-700 text-white cursor-pointer'
-            : 'lyqa-level-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 cursor-pointer';
-        });
-
-        document.querySelectorAll('.lyqa-cat-btn').forEach((btn) => {
-          const isMatch = btn.dataset.lyqaCat === activeLyqaCategory;
-          btn.className = isMatch
-            ? 'lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-900 text-white cursor-pointer'
-            : 'lyqa-cat-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';
-        });
-
-        const filtered = lyqaTopics.filter((item) => {
-          if (activeLyqaLevel !== 'ALL' && item.level !== activeLyqaLevel) return false;
-          if (activeLyqaCategory !== 'ALL' && item.category !== activeLyqaCategory) return false;
-          if (!q) return true;
-          return [item.title, item.level, item.category, item.videoId, item.summary, item.duration]
-            .join(' ')
-            .toLowerCase()
-            .includes(q);
-        });
-
-        if (playlistCountEl) {
-          playlistCountEl.textContent = `Showing ${filtered.length} of ${totalTopics} lesson${totalTopics === 1 ? '' : 's'}`;
-        }
-
-        if (!sidebarEl) return;
-
-        if (filtered.length === 0) {
-          sidebarEl.innerHTML = `
-            <div class="rounded-xl border border-slate-200 bg-white p-5 text-xs sm:text-sm text-slate-500 text-center">
-              No Grammar &amp; Correct Usage lessons match this filter or search keyword.
-            </div>
-          `;
-          return;
-        }
-
-        sidebarEl.innerHTML = filtered
-          .map((item) => {
-            const isWatched = watchedLyqaIds.has(item.id);
-            const isActive = activeLyqaResource && activeLyqaResource.id === item.id;
-
-            return `
-              <div
-                data-select-lyqa="${escapeHtml(item.id)}"
-                class="lyqa-playlist-row rounded-xl border p-3 transition cursor-pointer ${
-                  isActive
-                    ? 'border-blue-600 bg-blue-50/90 ring-2 ring-blue-200'
-                    : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50'
-                }"
-              >
-                <div class="flex items-start justify-between gap-2">
-                  <div class="flex flex-wrap items-center gap-1">
-                    <span class="inline-block px-2 py-0.5 rounded-full text-[10px] font-bold ${
-                      isActive ? 'bg-blue-700 text-white' : 'bg-slate-100 text-slate-700'
-                    }">
-                      ${isActive ? 'Now Playing' : escapeHtml(item.level)}
-                    </span>
-                    <span class="inline-block px-2 py-0.5 rounded-full text-[10px] font-semibold bg-rose-50 text-rose-700">
-                      ${escapeHtml(item.category)}
-                    </span>
-                  </div>
-                  <span class="text-[11px] font-mono text-slate-500 shrink-0">#${escapeHtml(String(item.lessonNumber))}</span>
-                </div>
-
-                <h4 class="text-xs sm:text-sm font-bold text-slate-900 mt-1.5 leading-snug">
-                  ${escapeHtml(item.title)}
-                </h4>
-
-                <div class="mt-2 pt-2 border-t border-slate-100 flex items-center justify-between gap-2">
-                  <label
-                    class="inline-flex items-center gap-1.5 text-xs font-semibold ${
-                      isWatched ? 'text-emerald-700' : 'text-slate-700'
-                    } cursor-pointer select-none"
-                    data-stop-row-click="true"
-                  >
-                    <input
-                      type="checkbox"
-                      data-check-lyqa-watched="${escapeHtml(item.id)}"
-                      class="lyqa-watched-checkbox rounded border-slate-300 text-emerald-600 focus:ring-emerald-500 cursor-pointer"
-                      ${isWatched ? 'checked' : ''}
-                    />
-                    <span>${isWatched ? 'Watched ✓' : 'Mark as Watched'}</span>
-                  </label>
-
-                  <a
-                    href="${escapeHtml(item.url)}"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    data-stop-row-click="true"
-                    class="text-[11px] font-bold text-rose-600 hover:underline shrink-0"
-                  >
-                    YouTube &nearr;
-                  </a>
-                </div>
-              </div>
-            `;
-          })
-          .join('');
-
-        sidebarEl.querySelectorAll('.lyqa-playlist-row').forEach((row) => {
-          row.addEventListener('click', (e) => {
-            if (e.target.closest('[data-stop-row-click="true"]')) return;
-            const id = row.dataset.selectLyqa;
-            if (id) {
-              selectLyqaItem(id, false);
-              renderLyqaLibrary();
-            }
-          });
-        });
-
-        sidebarEl.querySelectorAll('.lyqa-watched-checkbox').forEach((box) => {
-          box.addEventListener('change', (e) => {
-            e.stopPropagation();
-            const id = box.dataset.checkLyqaWatched;
-            if (id) toggleLyqaWatched(id);
-          });
-        });
-      }
-
-      /* Bind All Interactive Event Listeners */
-      function bindEvents() {
-        document.querySelectorAll('.nav-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            const sec = btn.dataset.section;
-            if (sec) switchSection(sec);
-          });
-        });
-
-        document.querySelectorAll('.rev-view-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            reviewerViewMode = btn.dataset.revView || 'split';
-            document.querySelectorAll('.rev-view-btn').forEach((b) => {
-              const active = b.dataset.revView === reviewerViewMode;
-              b.className = active
-                ? 'rev-view-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-blue-700 text-white cursor-pointer'
-                : 'rev-view-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer';
-            });
-            renderReviewer();
-          });
-        });
-        document.getElementById('reviewer-search')?.addEventListener('input', renderReviewer);
-
-        // Timed Mock Exams
-        document.querySelectorAll('.exam-preset-btn').forEach((btn) => {
-          btn.addEventListener('click', () => startExamPreset(btn.dataset.examPreset));
-        });
-        document.getElementById('btn-prev-exam-page')?.addEventListener('click', () => {
-          if (!activeExamSession) return;
-          saveCurrentPageAnswers();
-          activeExamSession.currentPage -= 1;
-          renderExamPage();
-        });
-        document.getElementById('btn-next-exam-page')?.addEventListener('click', () => {
-          if (!activeExamSession) return;
-          saveCurrentPageAnswers();
-          activeExamSession.currentPage += 1;
-          renderExamPage();
-        });
-        document.getElementById('btn-submit-exam')?.addEventListener('click', () => submitActiveExam(false));
-        document.getElementById('btn-cancel-exam')?.addEventListener('click', () => {
-          stopExamTimer();
-          activeExamSession = null;
-          document.getElementById('active-exam-box')?.classList.add('hidden');
-          const timerEl = document.getElementById('exam-timer-display');
-          if (timerEl) timerEl.textContent = 'Timer Ready: --:--';
-        });
-        document.getElementById('btn-clear-attempts')?.addEventListener('click', () => {
-          attemptsLog = [];
-          writeStorage(STORAGE_KEYS.ATTEMPTS, attemptsLog);
-          renderAttemptsTable();
-          showToast('Cleared mock exam attempt history.', 'info');
-        });
-
-        // CS Form No. 100
-        document.querySelectorAll('[data-form-field]').forEach((el) => {
-          el.addEventListener('input', () => writeStorage(STORAGE_KEYS.FORM_DATA, collectFormValues()));
-          el.addEventListener('change', () => writeStorage(STORAGE_KEYS.FORM_DATA, collectFormValues()));
-        });
-        document.getElementById('btn-print-form')?.addEventListener('click', () => window.print());
-        document.getElementById('btn-export-doc')?.addEventListener('click', () => {
-          const htmlDoc = `<html><head><meta charset="utf-8"><title>CS Form 100</title></head><body><pre style="font-family:Arial,sans-serif;">${escapeHtml(formatFormPlainText(collectFormValues()))}</pre></body></html>`;
-          downloadFile('CS-Form-100-Application.doc', htmlDoc, 'application/msword');
-        });
-        document.getElementById('btn-export-rtf')?.addEventListener('click', () => {
-          const lines = formatFormPlainText(collectFormValues())
-            .split('\n')
-            .map((line) => line.replace(/([\\{}])/g, '\\$1') + '\\par');
-          downloadFile('CS-Form-100-Application.rtf', `{\\rtf1\\ansi\\deff0 ${lines.join('\n')}}`, 'application/rtf');
-        });
-        document.getElementById('btn-export-txt')?.addEventListener('click', () => {
-          downloadFile('CS-Form-100-Application.txt', formatFormPlainText(collectFormValues()), 'text/plain;charset=utf-8');
-        });
-        document.getElementById('btn-clear-form')?.addEventListener('click', () => {
-          document.getElementById('csform100-form')?.reset();
-          writeStorage(STORAGE_KEYS.FORM_DATA, {});
-          showToast('Cleared CS Form No. 100 fields.', 'info');
-        });
-
-        // Centers search
-        document.getElementById('centers-search')?.addEventListener('input', renderCenters);
-
-        // Toast & Mode & Reset
-        document.getElementById('toast-close')?.addEventListener('click', () => {
-          document.getElementById('toast-banner')?.classList.add('hidden');
-          if (toastTimer) clearTimeout(toastTimer);
-        });
-
-        document.getElementById('btn-toggle-mode')?.addEventListener('click', () => {
-          studyMode = studyMode === 'offline' ? 'online-offline' : 'offline';
-          writeStorage(STORAGE_KEYS.MODE, studyMode);
-          applyStudyMode();
-          showToast(
-            studyMode === 'offline' ? 'Switched to Offline Local Mode.' : 'Switched to Online + Offline Mode.',
-            'info'
-          );
-        });
-
-        document.getElementById('btn-reset-demo')?.addEventListener('click', () => {
-          stopExamTimer();
-          activeExamSession = null;
-          document.getElementById('active-exam-box')?.classList.add('hidden');
-          const timerEl = document.getElementById('exam-timer-display');
-          if (timerEl) timerEl.textContent = 'Timer Ready: --:--';
-
-          reviewedSubtopics = new Set();
-          watchedLyqaIds = new Set();
-          activeLyqaLevel = 'ALL';
-          activeLyqaCategory = 'ALL';
-          attemptsLog = [];
-          passersList = VERIFIED_TOP10_PASSERS_2020_2025.slice();
-          feedbackItems = INITIAL_FEEDBACK.slice();
-          lyqaFallbackVisible = false;
-
-          writeStorage(STORAGE_KEYS.PROGRESS, []);
-          writeStorage(STORAGE_KEYS.LYQA_WATCHED, []);
-          writeStorage(STORAGE_KEYS.ATTEMPTS, []);
-          writeStorage(STORAGE_KEYS.FORM_DATA, {});
-          writeStorage(STORAGE_KEYS.PASSERS, passersList);
-          writeStorage(STORAGE_KEYS.FEEDBACK, feedbackItems);
-
-          document.getElementById('csform100-form')?.reset();
-          activeLyqaResource = lyqaTopics[0];
-          updateProgressBar();
-          renderReviewer();
-          renderAttemptsTable();
-          renderCenters();
-          renderPassersTable();
-          renderFeedback();
-          renderLyqaLibrary();
-          showToast('Studio data reset to defaults.', 'info');
-        });
-
-        window.addEventListener('online', updateNetworkBadge);
-        window.addEventListener('offline', updateNetworkBadge);
-
-        // Passers 2020-2025
-        document.querySelectorAll('.passer-year-tab').forEach((tab) => {
-          tab.addEventListener('click', () => {
-            const yearSel = document.getElementById('passer-year-filter');
-            if (yearSel) yearSel.value = tab.dataset.passerYearTab || 'ALL';
-            renderPassersTable();
-          });
-        });
-        document.getElementById('passer-search')?.addEventListener('input', renderPassersTable);
-        document.getElementById('passer-year-filter')?.addEventListener('change', renderPassersTable);
-
-        // Feedback
-        document.getElementById('feedback-form')?.addEventListener('submit', (e) => {
-          e.preventDefault();
-          const nameVal = document.getElementById('fb-name')?.value.trim();
-          const trackVal = document.getElementById('fb-track')?.value || 'Both / General Review';
-          const ratingVal = Number(document.getElementById('fb-rating')?.value || 5);
-          const commentVal = document.getElementById('fb-comment')?.value.trim();
-
-          if (!nameVal || !commentVal) {
-            showToast('Please enter both your name and feedback/review note.', 'warn');
-            return;
-          }
-
-          feedbackItems.unshift({
-            id: `fb-${Date.now()}`,
-            name: nameVal,
-            track: trackVal,
-            rating: ratingVal,
-            comment: commentVal,
-            createdAt: new Date().toISOString().slice(0, 10)
-          });
-          writeStorage(STORAGE_KEYS.FEEDBACK, feedbackItems);
-          renderFeedback();
-          e.target.reset();
-          showToast('Saved feedback locally.', 'info');
-        });
-
-        document.getElementById('btn-export-feedback')?.addEventListener('click', () => {
-          try {
-            const blob = new Blob([JSON.stringify(feedbackItems, null, 2)], { type: 'application/json' });
-            const url = URL.createObjectURL(blob);
-            const a = document.createElement('a');
-            a.href = url;
-            a.download = 'cse-review-studio-feedback.json';
-            document.body.appendChild(a);
-            a.click();
-            a.remove();
-            URL.revokeObjectURL(url);
-            showToast('Exported feedback as JSON.', 'info');
-          } catch (err) {
-            showToast('Could not export feedback.', 'warn');
-          }
-        });
-
-        document.getElementById('btn-clear-feedback')?.addEventListener('click', () => {
-          feedbackItems = [];
-          writeStorage(STORAGE_KEYS.FEEDBACK, feedbackItems);
-          renderFeedback();
-          showToast('Cleared all feedback items.', 'info');
-        });
-
-        // Section 7: Team Lyqa Level Tabs, Category Filter, Search & Player Controls
-        document.querySelectorAll('.lyqa-level-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            activeLyqaLevel = btn.dataset.lyqaLevel || 'ALL';
-            renderLyqaLibrary();
-          });
-        });
-
-        document.querySelectorAll('.lyqa-cat-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            activeLyqaCategory = btn.dataset.lyqaCat || 'ALL';
-            renderLyqaLibrary();
-          });
-        });
-
-        document.getElementById('lyqa-search')?.addEventListener('input', renderLyqaLibrary);
-
-        document.getElementById('btn-desk-mark-watched')?.addEventListener('click', () => {
-          if (activeLyqaResource) toggleLyqaWatched(activeLyqaResource.id);
-        });
-
-        document.getElementById('btn-clear-lyqa-watched')?.addEventListener('click', () => {
-          watchedLyqaIds = new Set();
-          writeStorage(STORAGE_KEYS.LYQA_WATCHED, []);
-          renderLyqaLibrary();
-          showToast('Reset Team Lyqa watched progress.', 'info');
-        });
-
-        document.getElementById('btn-toggle-embed-fallback')?.addEventListener('click', () => {
-          lyqaFallbackVisible = !lyqaFallbackVisible;
-          applyFallbackVisibility();
-        });
-
-        document.getElementById('btn-retry-embed-player')?.addEventListener('click', () => {
-          lyqaFallbackVisible = false;
-          const frameEl = document.getElementById('yt-player-frame');
-          if (frameEl && activeLyqaResource) {
-            frameEl.setAttribute('src', buildEmbedUrl(activeLyqaResource));
-          }
-          applyFallbackVisibility();
-        });
-
-        document.getElementById('yt-player-frame')?.addEventListener('error', () => {
-          lyqaFallbackVisible = true;
-          applyFallbackVisibility();
-        });
-      }
-
-      function init() {
-        applyStudyMode();
-        updateNetworkBadge();
-        restoreFormValues();
-        updateProgressBar();
-        bindEvents();
-        renderReviewer();
-        renderAttemptsTable();
-        renderCenters();
-        renderPassersTable();
-        renderFeedback();
-        renderLyqaLibrary();
-        switchSection('reviewer');
-      }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', init);
-      } else {
-        init();
-      }
-    })();
-  </script>
-</body>
-</html>
+                  solution: 'Rule: Statute Title\n
