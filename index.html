@@ -1398,8 +1398,1090 @@
         ...CSE_SUBPRO_TOPIC_VIDEOS
       ];
 
-      /* Safe fallback if REVIEWER_SYLLABUS is not defined above */
-      const REVIEWER_SYLLABUS = [];
+      /* Complete CSE Reviewer Syllabus: 11 Professional + 11 Sub-Professional Topics */
+      const REVIEWER_SYLLABUS = [
+        /* ==================== CSE PROFESSIONAL (11 TOPICS) ==================== */
+        {
+          id: 'pro-vocab',
+          level: 'Professional',
+          title: '1. Vocabulary',
+          subtopics: [
+            {
+              id: 'pro-vocab-1',
+              title: 'Synonyms, Antonyms & Context Clues',
+              explanation:
+                'Use surrounding context clues (contrast words like "although", "however", "despite"; cause-and-effect words like "therefore"; or restatement clues) and word roots/prefixes/suffixes to determine meaning without guessing blindly.',
+              examples: [
+                {
+                  q: '1. Despite the storm, the captain remained STEADFAST in his decision to stay on course.',
+                  choices: 'A. hesitant  B. unwavering  C. careless  D. fearful',
+                  solution:
+                    'Step 1: Spot the contrast clue -> [Despite the storm]\nStep 2: Expected reaction to a storm is fear or hesitation.\nStep 3: Because of "Despite", the captain felt the opposite -> firm and steady.\n= B. unwavering',
+                  answer: 'B. unwavering'
+                },
+                {
+                  q: '2. Choose the word most nearly OPPOSITE in meaning to MITIGATE.',
+                  choices: 'A. lessen  B. aggravate  C. soothe  D. relieve',
+                  solution:
+                    'Step 1: Define MITIGATE -> to make less severe, serious, or painful.\nStep 2: Options A, C, and D are all synonyms of mitigate.\nStep 3: The antonym (opposite) is to make worse -> [aggravate].\n= B. aggravate',
+                  answer: 'B. aggravate'
+                },
+                {
+                  q: '3. The clerk’s DILIGENT review of the vouchers prevented a major audit error.',
+                  choices: 'A. lazy  B. careless  C. thorough and hardworking  D. brief',
+                  solution:
+                    'Step 1: Analyze the cause-and-effect -> [prevented a major audit error].\nStep 2: Only careful, hardworking effort prevents errors.\nStep 3: Match with choice C.\n= C. thorough and hardworking',
+                  answer: 'C. thorough and hardworking'
+                },
+                {
+                  q: '4. Choose the closest synonym for CANDID.',
+                  choices: 'A. secretive  B. frank  C. hesitant  D. deceitful',
+                  solution:
+                    'Step 1: Recall root/usage -> a "candid" photo or remark is honest and unposed.\nStep 2: Eliminate negative/opposite traits (secretive, deceitful).\nStep 3: [frank] means open and honest.\n= B. frank',
+                  answer: 'B. frank'
+                },
+                {
+                  q: '5. Because the policy was AMBIGUOUS, employees interpreted it in different ways.',
+                  choices: 'A. crystal clear  B. unclear or open to multiple meanings  C. brief  D. strict',
+                  solution:
+                    'Step 1: Look at the effect -> [interpreted it in different ways].\nStep 2: A rule causing multiple interpretations must be unclear.\nStep 3: [ambiguous] = unclear/vague.\n= B. unclear or open to multiple meanings',
+                  answer: 'B. unclear or open to multiple meanings'
+                }
+              ],
+              aiTrick:
+                'When two choices look similar, plug both back into the sentence and check if the tone (positive/negative) matches the clue words.'
+            }
+          ]
+        },
+        {
+          id: 'pro-grammar',
+          level: 'Professional',
+          title: '2. Grammar and Correct Usage',
+          subtopics: [
+            {
+              id: 'pro-grammar-1',
+              title: 'Subject-Verb Agreement, Tenses & Modifiers',
+              explanation:
+                'Core Rule: Singular subjects take singular verbs (-s/-es in present tense); plural subjects take plural verbs. Ignore intervening prepositional phrases ("along with", "together with"). With "either...or / neither...nor", match the verb to the nearer subject.',
+              examples: [
+                {
+                  q: '1. Neither the manager nor the assistants ____ notified about the memo.',
+                  choices: 'A. was  B. were  C. is  D. has been',
+                  solution:
+                    'Step 1: Identify correlative conjunction -> [neither ... nor].\nStep 2: Find the subject nearer to the verb -> [assistants] (plural).\nStep 3: Choose the plural past-tense verb -> [were].\n= B. were',
+                  answer: 'B. were'
+                },
+                {
+                  q: '2. The list of approved applicants ____ posted on the bulletin board.',
+                  choices: 'A. are  B. were  C. is  D. have been',
+                  solution:
+                    'Step 1: Cross out the prepositional phrase -> [of approved applicants].\nStep 2: True subject is [The list] (singular).\nStep 3: Match with singular verb -> [is].\n= C. is',
+                  answer: 'C. is'
+                },
+                {
+                  q: '3. Everyone in the department ____ required to submit a quarterly report.',
+                  choices: 'A. are  B. is  C. were  D. have',
+                  solution:
+                    'Step 1: Identify indefinite pronoun -> [Everyone] (always singular).\nStep 2: Ignore [in the department].\nStep 3: Singular verb required -> [is].\n= B. is',
+                  answer: 'B. is'
+                },
+                {
+                  q: '4. By the time the director arrived, the staff ____ already finished the setup.',
+                  choices: 'A. has  B. have  C. had  D. will have',
+                  solution:
+                    'Step 1: Two past actions: arrived (simple past) and finished (earlier past).\nStep 2: Earlier past action requires Past Perfect Tense -> [had + past participle].\nStep 3: Use [had].\n= C. had',
+                  answer: 'C. had'
+                },
+                {
+                  q: '5. The director, along with her deputies, ____ attending the summit.',
+                  choices: 'A. is  B. are  C. were  D. have been',
+                  solution:
+                    'Step 1: Ignore intervening phrase -> [along with her deputies].\nStep 2: True subject is [The director] (singular).\nStep 3: Match with singular verb -> [is].\n= A. is',
+                  answer: 'A. is'
+                }
+              ],
+              aiTrick:
+                'Always bracket and ignore "of...", "with...", "along with...", and "as well as..." phrases before choosing the verb.'
+            }
+          ]
+        },
+        {
+          id: 'pro-para',
+          level: 'Professional',
+          title: '3. Paragraph Organization',
+          subtopics: [
+            {
+              id: 'pro-para-1',
+              title: 'Topic Sentence, Transitions & Logical Order',
+              explanation:
+                'Find the Topic Sentence first (usually general, no pronouns like "he/they/this", and no transition words like "However/Therefore"). Then link sentences by pronoun references, chronological order, or cause-and-effect transitions.',
+              examples: [
+                {
+                  q: '1. Order: (1) Finally, submit the form. (2) First, fill out your name. (3) Next, attach your ID photo.',
+                  choices: 'A. 1-2-3  B. 2-3-1  C. 3-2-1  D. 2-1-3',
+                  solution:
+                    'Step 1: Identify sequence markers -> [First] (2), [Next] (3), [Finally] (1).\nStep 2: Arrange chronologically -> 2 -> 3 -> 1.\n= B. 2-3-1',
+                  answer: 'B. 2-3-1'
+                },
+                {
+                  q: '2. Which sentence is the best OPENING (Topic) sentence?',
+                  choices: 'A. This program saved the city millions.  B. Therefore, we must support it.  C. Manila launched a solar-energy program last year.  D. It also reduced blackouts.',
+                  solution:
+                    'Step 1: Eliminate sentences starting with pronouns/transitions -> A (This), B (Therefore), D (It).\nStep 2: Choice C introduces the subject [solar-energy program].\n= C. Manila launched a solar-energy program last year.',
+                  answer: 'C. Manila launched a solar-energy program last year.'
+                },
+                {
+                  q: '3. Order: (1) As a result, traffic eased. (2) The city opened a new bypass road. (3) Commuters now save 30 minutes daily.',
+                  choices: 'A. 2-1-3  B. 1-2-3  C. 3-2-1  D. 2-3-1',
+                  solution:
+                    'Step 1: Cause/Action -> (2) opened a new bypass road.\nStep 2: Immediate effect -> (1) [As a result], traffic eased.\nStep 3: Outcome -> (3) commuters save 30 minutes.\n= A. 2-1-3',
+                  answer: 'A. 2-1-3'
+                },
+                {
+                  q: '4. Which sentence logically ends a paragraph about water conservation?',
+                  choices: 'A. Water covers most of Earth.  B. In conclusion, simple daily habits preserve water for future generations.  C. For example, turn off the tap.  D. First, check for leaks.',
+                  solution:
+                    'Step 1: Look for concluding transition -> [In conclusion].\nStep 2: Summarizes the main takeaway.\n= B. In conclusion, simple daily habits preserve water for future generations.',
+                  answer: 'B. In conclusion, simple daily habits preserve water for future generations.'
+                },
+                {
+                  q: '5. Which transition best connects a problem sentence to its contrasting solution?',
+                  choices: 'A. Similarly  B. However  C. Moreover  D. For instance',
+                  solution:
+                    'Step 1: Problem vs. Solution expresses contrast/shift.\nStep 2: [However] signals contrast.\n= B. However',
+                  answer: 'B. However'
+                }
+              ],
+              aiTrick:
+                'Check the choices to spot the first and last sentence candidates immediately; you rarely need to re-read every permutation.'
+            }
+          ]
+        },
+        {
+          id: 'pro-reading',
+          level: 'Professional',
+          title: '4. Reading Comprehension',
+          subtopics: [
+            {
+              id: 'pro-reading-1',
+              title: 'Main Idea, Inference & Author Purpose',
+              explanation:
+                'Read the question BEFORE the passage so you know what to hunt for. The Main Idea covers the whole paragraph (not a tiny detail). Valid Inferences must be directly supported by text evidence—avoid extreme words like "always" or "never".',
+              examples: [
+                {
+                  q: '1. Passage: "Regular 20-minute walks improve blood flow, reduce stress hormones, and boost daily focus." What is the main idea?',
+                  choices: 'A. Walking cures all diseases.  B. Short daily walks offer multiple health benefits.  C. Stress is impossible to avoid.  D. Only athletes should walk.',
+                  solution:
+                    'Step 1: Eliminate extreme claims -> A ("all"), C ("impossible"), D ("only").\nStep 2: Choice B summarizes blood flow, stress, and focus.\n= B. Short daily walks offer multiple health benefits.',
+                  answer: 'B. Short daily walks offer multiple health benefits.'
+                },
+                {
+                  q: '2. Passage: "Unlike previous years, office paper use dropped by 40% after digital memos were adopted." What can be inferred?',
+                  choices: 'A. Digital memos helped reduce paper use.  B. The office banned all computers.  C. Paper prices doubled.  D. Employees stopped writing memos.',
+                  solution:
+                    'Step 1: Match evidence -> [after digital memos were adopted] paper dropped 40%.\nStep 2: Direct logical inference is Choice A.\n= A. Digital memos helped reduce paper use.',
+                  answer: 'A. Digital memos helped reduce paper use.'
+                },
+                {
+                  q: '3. Passage: "Citizens are encouraged to segregate biodegradable and recyclable waste before collection day." Author’s purpose?',
+                  choices: 'A. To entertain  B. To persuade/instruct proper waste sorting  C. To criticize collectors  D. To tell a story',
+                  solution:
+                    'Step 1: Notice action directive -> [encouraged to segregate].\nStep 2: Purpose is to instruct/persuade citizens.\n= B. To persuade/instruct proper waste sorting',
+                  answer: 'B. To persuade/instruct proper waste sorting'
+                },
+                {
+                  q: '4. Which answer choice is most likely a DISTRACTOR (trap) in CSE reading?',
+                  choices: 'A. Supported directly by the passage  B. Uses extreme words like "always/never/all"  C. Paraphrases the topic sentence  D. Matches the author’s tone',
+                  solution:
+                    'Step 1: CSE passages rarely make absolute claims.\nStep 2: Extreme qualifiers [always/never/all] are classic traps.\n= B. Uses extreme words like "always/never/all"',
+                  answer: 'B. Uses extreme words like "always/never/all"'
+                },
+                {
+                  q: '5. Passage: "Although the deadline was tight, the team delivered an accurate report." Tone of the passage?',
+                  choices: 'A. Bitter  B. Appreciative/positive  C. Sarcastic  D. Fearful',
+                  solution:
+                    'Step 1: Focus on outcome -> [delivered an accurate report] despite tight deadline.\nStep 2: Reflects a positive/appreciative tone.\n= B. Appreciative/positive',
+                  answer: 'B. Appreciative/positive'
+                }
+              ],
+              aiTrick:
+                'Always prefer the choice that paraphrases the text accurately without adding outside assumptions.'
+            }
+          ]
+        },
+        {
+          id: 'pro-analogy',
+          level: 'Professional',
+          title: '5. Analogy',
+          subtopics: [
+            {
+              id: 'pro-analogy-1',
+              title: 'Word Relationships & Bridge Sentences',
+              explanation:
+                'Build a short, exact "bridge sentence" linking the first pair (A is to B). Keep the exact word order and part of speech when testing the choices.',
+              examples: [
+                {
+                  q: '1. THERMOMETER : TEMPERATURE :: BAROMETER : ____',
+                  choices: 'A. wind  B. air pressure  C. humidity  D. rainfall',
+                  solution:
+                    'Step 1: Bridge -> [A thermometer measures temperature].\nStep 2: Apply -> [A barometer measures air pressure].\n= B. air pressure',
+                  answer: 'B. air pressure'
+                },
+                {
+                  q: '2. AUTHOR : NOVEL :: SCULPTOR : ____',
+                  choices: 'A. brush  B. statue  C. poem  D. theater',
+                  solution:
+                    'Step 1: Bridge -> [An author creates a novel].\nStep 2: Apply -> [A sculptor creates a statue].\n= B. statue',
+                  answer: 'B. statue'
+                },
+                {
+                  q: '3. SEED : TREE :: CATERPILLAR : ____',
+                  choices: 'A. leaf  B. soil  C. butterfly  D. branch',
+                  solution:
+                    'Step 1: Bridge -> [A seed grows into a tree].\nStep 2: Apply -> [A caterpillar transforms into a butterfly].\n= C. butterfly',
+                  answer: 'C. butterfly'
+                },
+                {
+                  q: '4. BRUSH : PAINTER :: SCALPEL : ____',
+                  choices: 'A. teacher  B. surgeon  C. baker  D. pilot',
+                  solution:
+                    'Step 1: Bridge -> [A brush is the tool used by a painter].\nStep 2: Apply -> [A scalpel is the tool used by a surgeon].\n= B. surgeon',
+                  answer: 'B. surgeon'
+                },
+                {
+                  q: '5. FRUGAL : WASTEFUL :: BRAVE : ____',
+                  choices: 'A. bold  B. timid  C. strong  D. loud',
+                  solution:
+                    'Step 1: Bridge -> [Frugal is the opposite of wasteful].\nStep 2: Apply -> [Brave is the opposite of timid].\n= B. timid',
+                  answer: 'B. timid'
+                }
+              ],
+              aiTrick:
+                'If two choices fit your bridge sentence, make your bridge sentence more specific (e.g., tool vs. product, part vs. whole).'
+            }
+          ]
+        },
+        {
+          id: 'pro-logic',
+          level: 'Professional',
+          title: '6. Logic',
+          subtopics: [
+            {
+              id: 'pro-logic-1',
+              title: 'Syllogisms, Assumptions & Deductive Reasoning',
+              explanation:
+                'Accept premises as 100% true for the question. Use quick Venn diagrams for "All / Some / No" statements. Remember: "All A are B" does NOT mean "All B are A".',
+              examples: [
+                {
+                  q: '1. All engineers are problem-solvers. Ana is an engineer. Therefore:',
+                  choices: 'A. All problem-solvers are engineers.  B. Ana is a problem-solver.  C. Ana is not a problem-solver.  D. Some engineers are not problem-solvers.',
+                  solution:
+                    'Step 1: Diagram -> [Ana] is inside [Engineers], which is inside [Problem-solvers].\nStep 2: Therefore, Ana must be inside [Problem-solvers].\n= B. Ana is a problem-solver.',
+                  answer: 'B. Ana is a problem-solver.'
+                },
+                {
+                  q: '2. No reptiles are mammals. All snakes are reptiles. Therefore:',
+                  choices: 'A. Some snakes are mammals.  B. No snakes are mammals.  C. All mammals are snakes.  D. Some reptiles are mammals.',
+                  solution:
+                    'Step 1: [Reptiles] and [Mammals] do not overlap.\nStep 2: [Snakes] is completely inside [Reptiles].\nStep 3: Thus, no snakes are mammals.\n= B. No snakes are mammals.',
+                  answer: 'B. No snakes are mammals.'
+                },
+                {
+                  q: '3. If it rains, the ground gets wet. The ground is wet. What can we conclude?',
+                  choices: 'A. It definitely rained.  B. It might have rained (other causes possible).  C. It did not rain.  D. The sun is shining.',
+                  solution:
+                    'Step 1: Avoid affirming the consequent fallacy.\nStep 2: A sprinkler or flood could also wet the ground.\n= B. It might have rained (other causes possible).',
+                  answer: 'B. It might have rained (other causes possible).'
+                },
+                {
+                  q: '4. Leo is taller than Mark. Mark is taller than Ben. Who is the shortest?',
+                  choices: 'A. Leo  B. Mark  C. Ben  D. Cannot be determined',
+                  solution:
+                    'Step 1: Order from tallest to shortest -> [Leo > Mark > Ben].\nStep 2: Shortest is [Ben].\n= C. Ben',
+                  answer: 'C. Ben'
+                },
+                {
+                  q: '5. "Only registered voters may enter the polling booth." Liza entered the polling booth. Therefore:',
+                  choices: 'A. Liza is a registered voter.  B. Liza is a poll watcher.  C. All voters entered.  D. Liza is a candidate.',
+                  solution:
+                    'Step 1: "Only A may do B" means if B happened, A must be true.\nStep 2: Liza entered -> Liza is a registered voter.\n= A. Liza is a registered voter.',
+                  answer: 'A. Liza is a registered voter.'
+                }
+              ],
+              aiTrick:
+                'Watch out for reversing "All A are B" into "All B are A"—that is the #1 CSE logic trap.'
+            }
+          ]
+        },
+        {
+          id: 'pro-num',
+          level: 'Professional',
+          title: '7. Numerical Reasoning',
+          subtopics: [
+            {
+              id: 'pro-num-1',
+              title: 'Percentages, Fractions, Ratios & Word Problems',
+              explanation:
+                'Key Formulas: Percentage = (Part / Whole) × 100 | Original Price = Sale Price ÷ (1 - Discount Rate) | Speed = Distance ÷ Time | Work Rate: 1/A + 1/B = 1/T.',
+              examples: [
+                {
+                  q: '1. An item costs ₱1,600 after a 20% discount. What was its original price?',
+                  choices: 'A. ₱1,920  B. ₱2,000  C. ₱2,200  D. ₱1,800',
+                  solution:
+                    'Step 1: Sale price is 100% - 20% = [80% or 0.80] of original.\nStep 2: Original = 1,600 ÷ 0.80\nStep 3: 16,000 ÷ 8 = [2,000]\n= B. ₱2,000',
+                  answer: 'B. ₱2,000'
+                },
+                {
+                  q: '2. What is 15% of 240?',
+                  choices: 'A. 24  B. 30  C. 36  D. 42',
+                  solution:
+                    'Step 1: Mental shortcut -> 10% of 240 = [24]\nStep 2: 5% is half of 10% -> 24 ÷ 2 = [12]\nStep 3: 24 + 12 = [36]\n= C. 36',
+                  answer: 'C. 36'
+                },
+                {
+                  q: '3. Find the next number in the series: 3, 6, 12, 24, ___',
+                  choices: 'A. 36  B. 42  C. 48  D. 54',
+                  solution:
+                    'Step 1: Check pattern -> each term is multiplied by [2].\nStep 2: 24 × 2 = [48]\n= C. 48',
+                  answer: 'C. 48'
+                },
+                {
+                  q: '4. A car travels 180 km in 3 hours. What is its average speed?',
+                  choices: 'A. 50 km/h  B. 60 km/h  C. 65 km/h  D. 70 km/h',
+                  solution:
+                    'Step 1: Formula -> Speed = Distance ÷ Time\nStep 2: 180 ÷ 3 = [60 km/h]\n= B. 60 km/h',
+                  answer: 'B. 60 km/h'
+                },
+                {
+                  q: '5. The ratio of men to women in an office is 3:5. If there are 40 employees total, how many are women?',
+                  choices: 'A. 15  B. 20  C. 25  D. 30',
+                  solution:
+                    'Step 1: Sum of ratio parts -> 3 + 5 = [8 parts]\nStep 2: Value of 1 part -> 40 ÷ 8 = [5]\nStep 3: Women = 5 parts × 5 = [25]\n= C. 25',
+                  answer: 'C. 25'
+                }
+              ],
+              aiTrick:
+                'Break percentages into 10%, 5%, and 1% chunks to solve mentally in under 10 seconds.'
+            }
+          ]
+        },
+        {
+          id: 'pro-const',
+          level: 'Professional',
+          title: '8. Philippine Constitution',
+          subtopics: [
+            {
+              id: 'pro-const-1',
+              title: '1987 Constitution, Bill of Rights & Three Branches',
+              explanation:
+                'Memorize the 3 branches (Legislative = Congress, Executive = President, Judicial = Supreme Court), the 3 Constitutional Commissions (CSC, COMELEC, COA), and key Bill of Rights protections (due process, equal protection, free speech).',
+              examples: [
+                {
+                  q: '1. Which body serves as the central personnel agency of the Philippine government?',
+                  choices: 'A. COA  B. COMELEC  C. Civil Service Commission  D. DBM',
+                  solution:
+                    'Step 1: Recall Article IX-B of the 1987 Constitution.\nStep 2: [Civil Service Commission (CSC)] manages government personnel.\n= C. Civil Service Commission',
+                  answer: 'C. Civil Service Commission'
+                },
+                {
+                  q: '2. What is the term of office of the President of the Philippines under the 1987 Constitution?',
+                  choices: 'A. 4 years with reelection  B. 6 years without reelection  C. 6 years with 1 reelection  D. 3 years',
+                  solution:
+                    'Step 1: Recall Article VII, Section 4.\nStep 2: President serves [6 years] and is NOT eligible for reelection.\n= B. 6 years without reelection',
+                  answer: 'B. 6 years without reelection'
+                },
+                {
+                  q: '3. Which branch of government has the power to enact laws?',
+                  choices: 'A. Executive  B. Legislative  C. Judicial  D. Ombudsman',
+                  solution:
+                    'Step 1: Separation of powers:\nExecutive = enforces | [Legislative (Congress)] = makes laws | Judicial = interprets.\n= B. Legislative',
+                  answer: 'B. Legislative'
+                },
+                {
+                  q: '4. What is the minimum age to run for President of the Philippines?',
+                  choices: 'A. 35  B. 40  C. 45  D. 50',
+                  solution:
+                    'Step 1: Quick age ladder -> Rep (25), Senator (35), [President/VP (40)].\n= B. 40',
+                  answer: 'B. 40'
+                },
+                {
+                  q: '5. Which right guarantees that no person shall be deprived of life, liberty, or property without legal procedure?',
+                  choices: 'A. Right to bail  B. Due process of law  C. Right to assemble  D. Right to privacy',
+                  solution:
+                    'Step 1: Article III, Section 1 (Bill of Rights).\nStep 2: Exact phrase defines [due process of law].\n= B. Due process of law',
+                  answer: 'B. Due process of law'
+                }
+              ],
+              aiTrick:
+                'Remember the 3 independent Constitutional Commissions as "CCC": CSC (personnel), COMELEC (elections), COA (audit).'
+            }
+          ]
+        },
+        {
+          id: 'pro-ra6713',
+          level: 'Professional',
+          title: '9. RA 6713 (Code of Conduct & Ethical Standards)',
+          subtopics: [
+            {
+              id: 'pro-ra6713-1',
+              title: '8 Norms of Conduct, 15-Day Rule & SALN',
+              explanation:
+                'RA 6713 establishes the 8 norms of conduct for public officials and employees: Commitment to public interest, Professionalism, Justness and sincerity, Political neutrality, Responsiveness to the public, Nationalism and patriotism, Commitment to democracy, and Simple living.',
+              examples: [
+                {
+                  q: '1. Within how many working days must public officials respond to letters, telegrams, or requests from the public?',
+                  choices: 'A. 5 working days  B. 10 working days  C. 15 working days  D. 30 working days',
+                  solution:
+                    'Step 1: Recall Section 5(a) of RA 6713.\nStep 2: Act promptly within [15 working days] from receipt.\n= C. 15 working days',
+                  answer: 'C. 15 working days'
+                },
+                {
+                  q: '2. When is the annual deadline for filing the Statement of Assets, Liabilities, and Net Worth (SALN)?',
+                  choices: 'A. March 31  B. April 30  C. June 30  D. December 31',
+                  solution:
+                    'Step 1: Annual SALN filing date under RA 6713.\nStep 2: On or before [April 30] of every year.\n= B. April 30',
+                  answer: 'B. April 30'
+                },
+                {
+                  q: '3. Which norm states that public officials must lead modest lives appropriate to their positions and income?',
+                  choices: 'A. Political neutrality  B. Simple living  C. Professionalism  D. Nationalism',
+                  solution:
+                    'Step 1: Keyword clue -> [modest lives].\nStep 2: Matches [Simple living].\n= B. Simple living',
+                  answer: 'B. Simple living'
+                },
+                {
+                  q: '4. Providing service to everyone without unfair discrimination regardless of party affiliation reflects:',
+                  choices: 'A. Political neutrality  B. Simple living  C. Secrecy  D. Nepotism',
+                  solution:
+                    'Step 1: Keyword clue -> [regardless of party affiliation].\nStep 2: Matches [Political neutrality].\n= A. Political neutrality',
+                  answer: 'A. Political neutrality'
+                },
+                {
+                  q: '5. How many days after assumption of office must a newly hired public official file an initial SALN?',
+                  choices: 'A. 15 days  B. 30 days  C. 60 days  D. 90 days',
+                  solution:
+                    'Step 1: Three SALN triggers -> Assumption ([30 days]), Annual (April 30), Separation (30 days).\n= B. 30 days',
+                  answer: 'B. 30 days'
+                }
+              ],
+              aiTrick:
+                'Memorize the key numbers of RA 6713: 8 Norms, 15 working days response, April 30 annual SALN, 30 days assumption/separation.'
+            }
+          ]
+        },
+        {
+          id: 'pro-peace',
+          level: 'Professional',
+          title: '10. Peace & Human Rights',
+          subtopics: [
+            {
+              id: 'pro-peace-1',
+              title: 'Universal Declaration of Human Rights & Peace Issues',
+              explanation:
+                'Human rights are universal, inalienable, and indivisible. Know the core role of the Commission on Human Rights (CHR) and peaceful conflict resolution principles.',
+              examples: [
+                {
+                  q: '1. Which international document adopted in 1948 serves as a global standard for fundamental human rights?',
+                  choices: 'A. Kyoto Protocol  B. Universal Declaration of Human Rights (UDHR)  C. Paris Agreement  D. ASEAN Charter',
+                  solution:
+                    'Step 1: Year [1948] + global human rights standard.\nStep 2: [Universal Declaration of Human Rights (UDHR)].\n= B. Universal Declaration of Human Rights (UDHR)',
+                  answer: 'B. Universal Declaration of Human Rights (UDHR)'
+                },
+                {
+                  q: '2. What is the primary role of the Philippine Commission on Human Rights (CHR)?',
+                  choices: 'A. Pass criminal laws  B. Investigate human rights violations  C. Collect income taxes  D. Run national elections',
+                  solution:
+                    'Step 1: CHR is an independent constitutional office.\nStep 2: Mandate is to [investigate human rights violations].\n= B. Investigate human rights violations',
+                  answer: 'B. Investigate human rights violations'
+                },
+                {
+                  q: '3. Saying human rights are "inalienable" means they:',
+                  choices: 'A. Can be bought  B. Cannot be taken away  C. Apply only to citizens  D. Expire at age 60',
+                  solution:
+                    'Step 1: Inalienable = [cannot be transferred or taken away].\n= B. Cannot be taken away',
+                  answer: 'B. Cannot be taken away'
+                },
+                {
+                  q: '4. Which method resolves disputes constructively through open dialogue and mutual agreement?',
+                  choices: 'A. Retaliation  B. Peaceful mediation/negotiation  C. Hostility  D. Discrimination',
+                  solution:
+                    'Step 1: Peace education promotes non-violent dialogue.\nStep 2: [Peaceful mediation/negotiation].\n= B. Peaceful mediation/negotiation',
+                  answer: 'B. Peaceful mediation/negotiation'
+                },
+                {
+                  q: '5. Who is guaranteed basic human rights under the UDHR?',
+                  choices: 'A. Only adults  B. Only professionals  C. All human beings without distinction  D. Only taxpayers',
+                  solution:
+                    'Step 1: Universality principle -> applies to [all human beings].\n= C. All human beings without distinction',
+                  answer: 'C. All human beings without distinction'
+                }
+              ],
+              aiTrick:
+                'Choose the option emphasizing equality, dignity, due process, and non-violent dialogue.'
+            }
+          ]
+        },
+        {
+          id: 'pro-env',
+          level: 'Professional',
+          title: '11. Environment Management & Protection',
+          subtopics: [
+            {
+              id: 'pro-env-1',
+              title: 'RA 9003, Clean Air/Water Acts & Climate Action',
+              explanation:
+                'Key Philippine environmental laws: RA 9003 (Ecological Solid Waste Management Act), RA 8749 (Clean Air Act), RA 9275 (Clean Water Act), and the 3Rs (Reduce, Reuse, Recycle).',
+              examples: [
+                {
+                  q: '1. Which law is known as the Ecological Solid Waste Management Act of 2000?',
+                  choices: 'A. RA 9003  B. RA 6713  C. RA 8749  D. RA 9275',
+                  solution:
+                    'Step 1: Match law numbers:\n[RA 9003] = Solid Waste | RA 8749 = Clean Air | RA 9275 = Clean Water.\n= A. RA 9003',
+                  answer: 'A. RA 9003'
+                },
+                {
+                  q: '2. Which law focuses on keeping Philippine air clean and regulating vehicle emissions?',
+                  choices: 'A. RA 9003  B. RA 8749  C. RA 9184  D. RA 10121',
+                  solution:
+                    'Step 1: Philippine Clean Air Act of 1999 = [RA 8749].\n= B. RA 8749',
+                  answer: 'B. RA 8749'
+                },
+                {
+                  q: '3. Which practice ranks HIGHEST in the waste management hierarchy (3Rs)?',
+                  choices: 'A. Recycle  B. Reuse  C. Reduce  D. Burn',
+                  solution:
+                    'Step 1: Order of preference -> [Reduce] first, then Reuse, then Recycle.\n= C. Reduce',
+                  answer: 'C. Reduce'
+                },
+                {
+                  q: '4. What is the main gas responsible for human-driven global warming?',
+                  choices: 'A. Oxygen  B. Nitrogen  C. Carbon dioxide  D. Helium',
+                  solution:
+                    'Step 1: Primary greenhouse gas from fossil fuels is [carbon dioxide (CO2)].\n= C. Carbon dioxide',
+                  answer: 'C. Carbon dioxide'
+                },
+                {
+                  q: '5. Which law protects Philippine water bodies from pollution?',
+                  choices: 'A. RA 9275  B. RA 9003  C. RA 6713  D. RA 8424',
+                  solution:
+                    'Step 1: Philippine Clean Water Act of 2004 = [RA 9275].\n= A. RA 9275',
+                  answer: 'A. RA 9275'
+                }
+              ],
+              aiTrick:
+                'Easy memory aid: 9003 = Trash (3Rs), 8749 = Air, 9275 = Water.'
+            }
+          ]
+        },
+
+        /* ==================== CSE SUB-PROFESSIONAL (11 TOPICS) ==================== */
+        {
+          id: 'sub-vocab',
+          level: 'Sub-Professional',
+          title: '1. Vocabulary',
+          subtopics: [
+            {
+              id: 'sub-vocab-1',
+              title: 'Synonyms, Antonyms & Everyday Context Clues',
+              explanation:
+                'Use sentence context clues to determine the exact meaning of everyday and workplace English words.',
+              examples: [
+                {
+                  q: '1. Please submit a BRIEF summary of the meeting.',
+                  choices: 'A. short and concise  B. very long  C. confusing  D. handwritten',
+                  solution: 'Step 1: [brief] means short in duration or length.\n= A. short and concise',
+                  answer: 'A. short and concise'
+                },
+                {
+                  q: '2. Choose the OPPOSITE of EXPAND.',
+                  choices: 'A. grow  B. widen  C. shrink  D. stretch',
+                  solution: 'Step 1: Expand = get bigger. Opposite = [shrink].\n= C. shrink',
+                  answer: 'C. shrink'
+                },
+                {
+                  q: '3. The clerk was PROMPT in answering the phone.',
+                  choices: 'A. late  B. immediate/on time  C. rude  D. slow',
+                  solution: 'Step 1: [prompt] means acting quickly and on time.\n= B. immediate/on time',
+                  answer: 'B. immediate/on time'
+                },
+                {
+                  q: '4. Choose the synonym for ASSIST.',
+                  choices: 'A. ignore  B. block  C. help  D. delay',
+                  solution: 'Step 1: [assist] means to help or support.\n= C. help',
+                  answer: 'C. help'
+                },
+                {
+                  q: '5. The instructions were VAGUE, so we asked for clarification.',
+                  choices: 'A. unclear  B. exact  C. colorful  D. short',
+                  solution: 'Step 1: Clue -> [asked for clarification].\nStep 2: Unclear = [vague].\n= A. unclear',
+                  answer: 'A. unclear'
+                }
+              ],
+              aiTrick: 'Substitute your chosen word back into the sentence to verify natural meaning.'
+            }
+          ]
+        },
+        {
+          id: 'sub-grammar',
+          level: 'Sub-Professional',
+          title: '2. Grammar and Correct Usage',
+          subtopics: [
+            {
+              id: 'sub-grammar-1',
+              title: 'Basic Subject-Verb Agreement & Pronouns',
+              explanation:
+                'Singular subject -> singular verb (is/was/has/goes). Plural subject -> plural verb (are/were/have/go).',
+              examples: [
+                {
+                  q: '1. She ____ to the office every morning by bus.',
+                  choices: 'A. go  B. goes  C. going  D. gone',
+                  solution: 'Step 1: Singular subject [She] in simple present -> add -es -> [goes].\n= B. goes',
+                  answer: 'B. goes'
+                },
+                {
+                  q: '2. The folders on the desk ____ ready for filing.',
+                  choices: 'A. is  B. was  C. are  D. has',
+                  solution: 'Step 1: Main subject is [folders] (plural).\nStep 2: Use plural verb [are].\n= C. are',
+                  answer: 'C. are'
+                },
+                {
+                  q: '3. Each of the employees ____ given a new ID card.',
+                  choices: 'A. were  B. are  C. was  D. have been',
+                  solution: 'Step 1: [Each] is always singular.\nStep 2: Use singular verb [was].\n= C. was',
+                  answer: 'C. was'
+                },
+                {
+                  q: '4. Mark and I ____ preparing the report now.',
+                  choices: 'A. is  B. am  C. are  D. was',
+                  solution: 'Step 1: Compound subject [Mark and I] = plural.\nStep 2: Use [are].\n= C. are',
+                  answer: 'C. are'
+                },
+                {
+                  q: '5. Please give the receipt to ____.',
+                  choices: 'A. he  B. she  C. they  D. him',
+                  solution: 'Step 1: After preposition [to], use object pronoun [him].\n= D. him',
+                  answer: 'D. him'
+                }
+              ],
+              aiTrick: 'Read the sentence quietly in your head—check the verb right after crossing out "on the desk" / "of the..." phrases.'
+            }
+          ]
+        },
+        {
+          id: 'sub-para',
+          level: 'Sub-Professional',
+          title: '3. Paragraph Organization',
+          subtopics: [
+            {
+              id: 'sub-para-1',
+              title: 'Sequencing Steps & Topic Sentences',
+              explanation:
+                'Arrange sentences in natural order using time words (First, Then, Next, Finally) and keep related ideas together.',
+              examples: [
+                {
+                  q: '1. Order: (1) Next, verify the ID. (2) First, greet the client. (3) Finally, issue the clearance.',
+                  choices: 'A. 1-2-3  B. 2-1-3  C. 3-1-2  D. 2-3-1',
+                  solution: 'Step 1: First (2) -> Next (1) -> Finally (3).\n= B. 2-1-3',
+                  answer: 'B. 2-1-3'
+                },
+                {
+                  q: '2. Which is the best opening sentence?',
+                  choices: 'A. Then, save the file.  B. Backing up files protects office records.  C. It takes only minutes.  D. Also, label the folder.',
+                  solution: 'Step 1: B introduces the main topic without transition words.\n= B. Backing up files protects office records.',
+                  answer: 'B. Backing up files protects office records.'
+                },
+                {
+                  q: '3. Order: (1) So she brought an umbrella. (2) Dark clouds gathered. (3) Rain started at noon.',
+                  choices: 'A. 2-1-3  B. 1-2-3  C. 3-1-2  D. 2-3-1',
+                  solution: 'Step 1: Clouds (2) -> action (1) -> rain (3).\n= A. 2-1-3',
+                  answer: 'A. 2-1-3'
+                },
+                {
+                  q: '4. Which transition adds another supporting point?',
+                  choices: 'A. However  B. Furthermore  C. Instead  D. Otherwise',
+                  solution: 'Step 1: [Furthermore] adds similar supporting information.\n= B. Furthermore',
+                  answer: 'B. Furthermore'
+                },
+                {
+                  q: '5. Which sentence concludes a memo?',
+                  choices: 'A. First, open the email.  B. Thank you for your cooperation.  C. For example, use blue ink.  D. Meanwhile, wait outside.',
+                  solution: 'Step 1: [Thank you for your cooperation.] is a polite closing.\n= B. Thank you for your cooperation.',
+                  answer: 'B. Thank you for your cooperation.'
+                }
+              ],
+              aiTrick: 'Hunt for "First / Next / Finally" clues immediately.'
+            }
+          ]
+        },
+        {
+          id: 'sub-reading',
+          level: 'Sub-Professional',
+          title: '4. Reading Comprehension',
+          subtopics: [
+            {
+              id: 'sub-reading-1',
+              title: 'Finding Facts & Main Ideas',
+              explanation:
+                'Locate specific facts stated in the passage and choose the main idea that covers the whole paragraph.',
+              examples: [
+                {
+                  q: '1. Notice: "The cashier window is open Monday to Friday, 8:00 AM to 4:00 PM." When is it open?',
+                  choices: 'A. Weekends only  B. Weekdays, 8 AM to 4 PM  C. 24 hours  D. Sundays',
+                  solution: 'Step 1: Monday to Friday = [Weekdays].\n= B. Weekdays, 8 AM to 4 PM',
+                  answer: 'B. Weekdays, 8 AM to 4 PM'
+                },
+                {
+                  q: '2. Memo: "Submit leave requests at least 3 days before the planned absence."',
+                  choices: 'A. Submit after the leave  B. File 3+ days ahead  C. No filing needed  D. File a year ahead',
+                  solution: 'Step 1: [at least 3 days before] -> 3+ days ahead.\n= B. File 3+ days ahead',
+                  answer: 'B. File 3+ days ahead'
+                },
+                {
+                  q: '3. Passage: "Clear labels on folders help staff locate documents quickly." Main idea?',
+                  choices: 'A. Labels are expensive  B. Labeling speeds up document retrieval  C. Staff dislike folders  D. Paper is obsolete',
+                  solution: 'Step 1: Directly matches [help staff locate documents quickly].\n= B. Labeling speeds up document retrieval',
+                  answer: 'B. Labeling speeds up document retrieval'
+                },
+                {
+                  q: '4. Notice: "Wear your office ID at all times inside the building." Who must wear an ID?',
+                  choices: 'A. Everyone inside the building  B. Only guards  C. Only visitors  D. Only managers',
+                  solution: 'Step 1: General building rule applies to all inside.\n= A. Everyone inside the building',
+                  answer: 'A. Everyone inside the building'
+                },
+                {
+                  q: '5. Passage: "Double-checking numbers prevents costly billing errors." Purpose?',
+                  choices: 'A. To encourage accuracy  B. To discourage billing  C. To entertain  D. To delay work',
+                  solution: 'Step 1: Promotes careful checking -> [encourage accuracy].\n= A. To encourage accuracy',
+                  answer: 'A. To encourage accuracy'
+                }
+              ],
+              aiTrick: 'Read the question first, then scan the passage for the exact keywords.'
+            }
+          ]
+        },
+        {
+          id: 'sub-spelling',
+          level: 'Sub-Professional',
+          title: '5. Spelling',
+          subtopics: [
+            {
+              id: 'sub-spelling-1',
+              title: 'Commonly Misspelled Words & Rules',
+              explanation:
+                'Watch double letters (accommodate, committee, embarrassment), "i before e except after c" (receive, believe), and silent letters (government, environment).',
+              examples: [
+                {
+                  q: '1. Choose the CORRECT spelling:',
+                  choices: 'A. accomodate  B. acommodate  C. accommodate  D. accommadate',
+                  solution: 'Step 1: Memory aid -> double C, double M -> [accommodate].\n= C. accommodate',
+                  answer: 'C. accommodate'
+                },
+                {
+                  q: '2. Choose the CORRECT spelling:',
+                  choices: 'A. recieve  B. receive  C. recive  D. receve',
+                  solution: 'Step 1: Rule -> i before e, EXCEPT after C -> [receive].\n= B. receive',
+                  answer: 'B. receive'
+                },
+                {
+                  q: '3. Choose the CORRECT spelling:',
+                  choices: 'A. enviroment  B. environment  C. enviorment  D. envirenment',
+                  solution: 'Step 1: Keep the word "iron" inside -> env[iron]ment.\n= B. environment',
+                  answer: 'B. environment'
+                },
+                {
+                  q: '4. Choose the CORRECT spelling:',
+                  choices: 'A. seperate  B. separete  C. separate  D. seprate',
+                  solution: 'Step 1: There is "a rat" in sep[a rat]e -> [separate].\n= C. separate',
+                  answer: 'C. separate'
+                },
+                {
+                  q: '5. Choose the CORRECT spelling:',
+                  choices: 'A. govenment  B. goverment  C. government  D. governement',
+                  solution: 'Step 1: Keep the [n] after "gover" -> gover[n]ment.\n= C. government',
+                  answer: 'C. government'
+                }
+              ],
+              aiTrick: 'Break tricky words into syllables and look for familiar root words inside them.'
+            }
+          ]
+        },
+        {
+          id: 'sub-clerical',
+          level: 'Sub-Professional',
+          title: '6. Clerical Operations',
+          subtopics: [
+            {
+              id: 'sub-clerical-1',
+              title: 'Alphabetical Filing & Office Procedures',
+              explanation:
+                'Filing Rule: File by Surname first, then First Name, then Middle Initial. Apply "nothing before something" (C. comes before Carlo). Ignore titles like Dr., Mr., Ms.',
+              examples: [
+                {
+                  q: '1. In standard alphabetical filing, which name comes FIRST?',
+                  choices: 'A. Reyes, Carlo M.  B. Reyes, Carlito  C. Reyes, C.  D. Reyes-Santos, C.',
+                  solution: 'Step 1: Compare after "Reyes,": [C.] is shorter than Carlo/Carlito.\nStep 2: Nothing before something -> [Reyes, C.].\n= C. Reyes, C.',
+                  answer: 'C. Reyes, C.'
+                },
+                {
+                  q: '2. Which name comes FIRST in alphabetical order?',
+                  choices: 'A. Santos, Maria  B. Santos, Marco  C. Santos, Mario  D. Santos, Marissa',
+                  solution: 'Step 1: Compare letters -> Mar[c]o vs. Mari[a] vs. Mari[o] vs. Mari[s]sa.\nStep 2: "c" comes before "i" -> [Santos, Marco].\n= B. Santos, Marco',
+                  answer: 'B. Santos, Marco'
+                },
+                {
+                  q: '3. When indexing "Dr. Jose P. Rizal" for alphabetical filing, index under:',
+                  choices: 'A. Dr.  B. Jose  C. Rizal, Jose P.  D. P.',
+                  solution: 'Step 1: Ignore title [Dr.]\nStep 2: Surname first -> [Rizal, Jose P.].\n= C. Rizal, Jose P.',
+                  answer: 'C. Rizal, Jose P.'
+                },
+                {
+                  q: '4. What does "CC" mean at the bottom of an office letter?',
+                  choices: 'A. Confidential Code  B. Carbon Copy (courtesy copy)  C. Certified Check  D. Clerk Copy',
+                  solution: 'Step 1: [CC] = Carbon Copy sent to additional recipients.\n= B. Carbon Copy (courtesy copy)',
+                  answer: 'B. Carbon Copy (courtesy copy)'
+                },
+                {
+                  q: '5. Which filing system organizes records by date (year, month, day)?',
+                  choices: 'A. Alphabetical  B. Chronological  C. Geographical  D. Subject',
+                  solution: 'Step 1: "Chrono" = time/date -> [Chronological].\n= B. Chronological',
+                  answer: 'B. Chronological'
+                }
+              ],
+              aiTrick: 'Always double-check letter-by-letter from left to right and apply "nothing before something".'
+            }
+          ]
+        },
+        {
+          id: 'sub-num',
+          level: 'Sub-Professional',
+          title: '7. Numerical Reasoning',
+          subtopics: [
+            {
+              id: 'sub-num-1',
+              title: 'Basic Operations, Percentages & Number Series',
+              explanation:
+                'Follow PEMDAS (Parentheses, Exponents, Multiplication/Division, Addition/Subtraction) and compute percentages using 10% and 5% shortcuts.',
+              examples: [
+                {
+                  q: '1. What is 10% of 450?',
+                  choices: 'A. 4.5  B. 45  C. 50  D. 90',
+                  solution: 'Step 1: Move the decimal 1 place left -> 450.0 -> [45].\n= B. 45',
+                  answer: 'B. 45'
+                },
+                {
+                  q: '2. Solve: 8 + 4 × 3',
+                  choices: 'A. 36  B. 20  C. 24  D. 15',
+                  solution: 'Step 1: Multiply first -> 4 × 3 = [12]\nStep 2: Add -> 8 + 12 = [20]\n= B. 20',
+                  answer: 'B. 20'
+                },
+                {
+                  q: '3. Next number: 5, 10, 15, 20, ___',
+                  choices: 'A. 22  B. 24  C. 25  D. 30',
+                  solution: 'Step 1: Add [5] each step -> 20 + 5 = [25].\n= C. 25',
+                  answer: 'C. 25'
+                },
+                {
+                  q: '4. What is 1/4 expressed as a percentage?',
+                  choices: 'A. 20%  B. 25%  C. 40%  D. 50%',
+                  solution: 'Step 1: 1 ÷ 4 = 0.25 = [25%].\n= B. 25%',
+                  answer: 'B. 25%'
+                },
+                {
+                  q: '5. A notebook costs ₱35. How much do 4 notebooks cost?',
+                  choices: 'A. ₱120  B. ₱130  C. ₱140  D. ₱150',
+                  solution: 'Step 1: 35 × 2 = 70; 70 × 2 = [140].\n= C. ₱140',
+                  answer: 'C. ₱140'
+                }
+              ],
+              aiTrick: 'Use PEMDAS so you never add before multiplying!'
+            }
+          ]
+        },
+        {
+          id: 'sub-const',
+          level: 'Sub-Professional',
+          title: '8. Philippine Constitution',
+          subtopics: [
+            {
+              id: 'sub-const-1',
+              title: 'Core Principles & Branches of Government',
+              explanation:
+                'Understand the 3 co-equal branches (Executive, Legislative, Judicial) and basic citizens’ rights under the 1987 Constitution.',
+              examples: [
+                {
+                  q: '1. Which branch enforces the laws of the Philippines?',
+                  choices: 'A. Executive  B. Legislative  C. Judicial  D. Local Council',
+                  solution: 'Step 1: President heads the [Executive] branch, which executes/enforces laws.\n= A. Executive',
+                  answer: 'A. Executive'
+                },
+                {
+                  q: '2. Which branch interprets the laws and settles legal disputes?',
+                  choices: 'A. Executive  B. Legislative  C. Judicial  D. Cabinet',
+                  solution: 'Step 1: Courts and Supreme Court belong to the [Judicial] branch.\n= C. Judicial',
+                  answer: 'C. Judicial'
+                },
+                {
+                  q: '3. Which agency administers the Civil Service Examination?',
+                  choices: 'A. COMELEC  B. COA  C. Civil Service Commission (CSC)  D. DOH',
+                  solution: 'Step 1: [CSC] handles civil service eligibility and exams.\n= C. Civil Service Commission (CSC)',
+                  answer: 'C. Civil Service Commission (CSC)'
+                },
+                {
+                  q: '4. What is the minimum voting age in Philippine national elections?',
+                  choices: 'A. 16  B. 18  C. 21  D. 25',
+                  solution: 'Step 1: Article V (Suffrage) -> at least [18 years old].\n= B. 18',
+                  answer: 'B. 18'
+                },
+                {
+                  q: '5. How many houses make up the Philippine Congress?',
+                  choices: 'A. 1  B. 2 (Senate & House of Representatives)  C. 3  D. 4',
+                  solution: 'Step 1: Bicameral Congress -> [2 houses].\n= B. 2 (Senate & House of Representatives)',
+                  answer: 'B. 2 (Senate & House of Representatives)'
+                }
+              ],
+              aiTrick: 'Remember: Executive = Enforces, Legislative = Laws, Judicial = Judges.'
+            }
+          ]
+        },
+        {
+          id: 'sub-ra6713',
+          level: 'Sub-Professional',
+          title: '9. RA 6713 (Code of Conduct & Ethical Standards)',
+          subtopics: [
+            {
+              id: 'sub-ra6713-1',
+              title: 'Public Service Ethics & Deadlines',
+              explanation:
+                'Public office is a public trust. Employees must serve promptly, courteously, and impartially.',
+              examples: [
+                {
+                  q: '1. Public officials must act on letters and requests within:',
+                  choices: 'A. 15 working days  B. 30 working days  C. 45 days  D. 60 days',
+                  solution: 'Step 1: RA 6713 requires response within [15 working days].\n= A. 15 working days',
+                  answer: 'A. 15 working days'
+                },
+                {
+                  q: '2. What is the annual SALN filing deadline?',
+                  choices: 'A. January 31  B. April 30  C. July 31  D. October 31',
+                  solution: 'Step 1: Every year on or before [April 30].\n= B. April 30',
+                  answer: 'B. April 30'
+                },
+                {
+                  q: '3. Putting public interest above personal interest reflects:',
+                  choices: 'A. Commitment to public interest  B. Favoritism  C. Indifference  D. Pride',
+                  solution: 'Step 1: First norm of RA 6713 -> [Commitment to public interest].\n= A. Commitment to public interest',
+                  answer: 'A. Commitment to public interest'
+                },
+                {
+                  q: '4. Serving clients courteously and promptly is an example of:',
+                  choices: 'A. Responsiveness to the public  B. Political bias  C. Secrecy  D. Delay',
+                  solution: 'Step 1: Courteous, prompt service = [Responsiveness to the public].\n= A. Responsiveness to the public',
+                  answer: 'A. Responsiveness to the public'
+                },
+                {
+                  q: '5. What does SALN stand for?',
+                  choices: 'A. Salary and Loan Notice  B. Statement of Assets, Liabilities, and Net Worth  C. Service Application List  D. State Audit Ledger',
+                  solution: 'Step 1: [Statement of Assets, Liabilities, and Net Worth].\n= B. Statement of Assets, Liabilities, and Net Worth',
+                  answer: 'B. Statement of Assets, Liabilities, and Net Worth'
+                }
+              ],
+              aiTrick: 'Pick the answer that reflects honesty, fairness, courtesy, and prompt service.'
+            }
+          ]
+        },
+        {
+          id: 'sub-peace',
+          level: 'Sub-Professional',
+          title: '10. Peace & Human Rights',
+          subtopics: [
+            {
+              id: 'sub-peace-1',
+              title: 'Respect, Equality & Peaceful Resolution',
+              explanation:
+                'Every person deserves equal dignity, respect, and fair treatment regardless of background.',
+              examples: [
+                {
+                  q: '1. Treating everyone fairly regardless of gender or religion upholds:',
+                  choices: 'A. Discrimination  B. Equality and human rights  C. Bias  D. Exclusion',
+                  solution: 'Step 1: Fair treatment = [Equality and human rights].\n= B. Equality and human rights',
+                  answer: 'B. Equality and human rights'
+                },
+                {
+                  q: '2. Which agency investigates human rights violations in the Philippines?',
+                  choices: 'A. CHR  B. BIR  C. LTO  D. Pag-IBIG',
+                  solution: 'Step 1: [CHR] = Commission on Human Rights.\n= A. CHR',
+                  answer: 'A. CHR'
+                },
+                {
+                  q: '3. The best way to handle a workplace disagreement is:',
+                  choices: 'A. Shouting  B. Calm, respectful dialogue  C. Spreading rumors  D. Ignoring duties',
+                  solution: 'Step 1: Peace principle -> [Calm, respectful dialogue].\n= B. Calm, respectful dialogue',
+                  answer: 'B. Calm, respectful dialogue'
+                },
+                {
+                  q: '4. Human rights belong to:',
+                  choices: 'A. All human beings  B. Only officials  C. Only wealthy citizens  D. Only students',
+                  solution: 'Step 1: Human rights are universal -> [All human beings].\n= A. All human beings',
+                  answer: 'A. All human beings'
+                },
+                {
+                  q: '5. Protecting children from abuse is a core part of:',
+                  choices: 'A. Human rights protection  B. Tax law  C. Traffic rules  D. Zoning law',
+                  solution: 'Step 1: Child protection is a fundamental [human rights] duty.\n= A. Human rights protection',
+                  answer: 'A. Human rights protection'
+                }
+              ],
+              aiTrick: 'Eliminate aggressive or discriminatory choices immediately.'
+            }
+          ]
+        },
+        {
+          id: 'sub-env',
+          level: 'Sub-Professional',
+          title: '11. Environment Management & Protection',
+          subtopics: [
+            {
+              id: 'sub-env-1',
+              title: 'Waste Segregation, 3Rs & Conservation',
+              explanation:
+                'Separate biodegradable, recyclable, and residual waste at source. Practice Reduce, Reuse, and Recycle daily.',
+              examples: [
+                {
+                  q: '1. Vegetable peels and food scraps belong in which bin?',
+                  choices: 'A. Biodegradable  B. Toxic waste  C. E-waste  D. Metal scrap',
+                  solution: 'Step 1: Food scraps decompose naturally -> [Biodegradable].\n= A. Biodegradable',
+                  answer: 'A. Biodegradable'
+                },
+                {
+                  q: '2. Turning off lights when leaving a room helps:',
+                  choices: 'A. Waste electricity  B. Conserve energy  C. Pollute water  D. Increase bills',
+                  solution: 'Step 1: Reduces power use -> [Conserve energy].\n= B. Conserve energy',
+                  answer: 'B. Conserve energy'
+                },
+                {
+                  q: '3. Which law governs solid waste management in the Philippines?',
+                  choices: 'A. RA 9003  B. RA 6713  C. RA 10121  D. RA 8424',
+                  solution: 'Step 1: [RA 9003] = Ecological Solid Waste Management Act.\n= A. RA 9003',
+                  answer: 'A. RA 9003'
+                },
+                {
+                  q: '4. Using a reusable water bottle instead of single-use plastic practices:',
+                  choices: 'A. Littering  B. Reducing waste  C. Burning waste  D. Wasting water',
+                  solution: 'Step 1: Prevents plastic trash -> [Reducing waste].\n= B. Reducing waste',
+                  answer: 'B. Reducing waste'
+                },
+                {
+                  q: '5. Planting trees helps protect the environment by:',
+                  choices: 'A. Increasing floods  B. Absorbing carbon dioxide and holding soil  C. Polluting rivers  D. Drying streams',
+                  solution: 'Step 1: Trees absorb CO2 and prevent erosion.\n= B. Absorbing carbon dioxide and holding soil',
+                  answer: 'B. Absorbing carbon dioxide and holding soil'
+                }
+              ],
+              aiTrick: 'Always choose the option that prevents waste or conserves natural resources.'
+            }
+          ]
+        }
+      ];
 
       /* Mock Exam Question Bank */
       const MOCK_QUESTION_BANK = [
